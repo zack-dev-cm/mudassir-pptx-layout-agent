@@ -1,0 +1,69 @@
+{
+  "schema": "pptx_layout_agent.validation_report.v1",
+  "generated_at_utc": "2026-05-08T03:47:07.590996+00:00",
+  "passed": true,
+  "gates": [
+    {
+      "name": "output_exists",
+      "passed": true,
+      "detail": "/Users/zack/Documents/GitHub/upwork_management/test_tasks/mudassir_pptx_agent_2026-05-08/subagent_review/outputs/mudassir_screening_mapped_deck.pptx"
+    },
+    {
+      "name": "pptx_openable",
+      "passed": true,
+      "detail": "Both source and generated PPTX open through python-pptx."
+    },
+    {
+      "name": "slide_count_preserved",
+      "passed": true,
+      "detail": "source=4 output=4"
+    },
+    {
+      "name": "slide_size_preserved",
+      "passed": true,
+      "detail": "source=(12191695,6858000) output=(12191695,6858000)"
+    },
+    {
+      "name": "shape_inventory_preserved",
+      "passed": true,
+      "detail": "missing=0 extra=0 source_shapes=67 output_shapes=67"
+    },
+    {
+      "name": "coordinates_preserved",
+      "passed": true,
+      "detail": "geometry drift count=0"
+    },
+    {
+      "name": "typography_preserved",
+      "passed": true,
+      "detail": "font profile drift count=0"
+    },
+    {
+      "name": "mapped_text_written",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "substantive_text_changed",
+      "passed": true,
+      "detail": "unchanged mapped shapes=0"
+    },
+    {
+      "name": "not_flattened_to_images",
+      "passed": true,
+      "detail": "No slide is represented as a single full-slide picture."
+    },
+    {
+      "name": "editable_text_present",
+      "passed": true,
+      "detail": "editable text shapes=45"
+    }
+  ],
+  "warnings": [],
+  "blockers": [],
+  "source_pptx": "/Users/zack/Documents/GitHub/upwork_management/test_tasks/mudassir_pptx_agent_2026-05-08/subagent_review/outputs/demo_source_unseen_like.pptx",
+  "output_pptx": "/Users/zack/Documents/GitHub/upwork_management/test_tasks/mudassir_pptx_agent_2026-05-08/subagent_review/outputs/mudassir_screening_mapped_deck.pptx",
+  "source_shape_count": 67,
+  "output_shape_count": 67,
+  "mapped_text_shape_count": 45
+}

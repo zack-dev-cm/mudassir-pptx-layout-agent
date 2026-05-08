@@ -1,0 +1,1019 @@
+{
+  "schema": "pptx_layout_agent.content_mapping.v1",
+  "generated_at_utc": "2026-05-08T03:47:07.236194+00:00",
+  "source_layout_sha256": "3292b133daf75ae779af6cfaf09d45ee09c114abf55593b84ad123de5329c22e",
+  "content_source": "/Users/zack/Documents/GitHub/upwork_management/test_tasks/mudassir_pptx_agent_2026-05-08/subagent_review/examples/new_content_brief.md",
+  "content_strategy": {
+    "mode": "deterministic_section_to_slide_mapping",
+    "rules": [
+      "Slides are processed dynamically in source order.",
+      "Text roles are inferred from placeholder, coordinate, size, font, and text density.",
+      "Replacement text is trimmed to the original container capacity to reduce overflow risk.",
+      "Non-text visuals are preserved as native PowerPoint objects; the deck is not flattened to images."
+    ]
+  },
+  "section_count": 4,
+  "mappings": [
+    {
+      "slide_number": 1,
+      "slide_path": "ppt/slides/slide1.xml",
+      "shape_id": 3,
+      "shape_name": "TextBox 2",
+      "shape_path": "3",
+      "role": "label",
+      "action": "replace_text",
+      "original_text": "Q4 OPERATING REVIEW",
+      "replacement_text": "Editable PPTX agent pilot",
+      "replacement_lines": [
+        "Editable PPTX agent pilot"
+      ],
+      "capacity_chars": 29,
+      "source_section_heading": "Editable PPTX agent pilot",
+      "source_evidence": [
+        "The pilot proves an agent can read an arbitrary PowerPoint deck, infer its structure, and produce a new editable PPTX without manual PowerPoint cleanup.",
+        "Preserve coordinates, hierarchy, typography, and slide count",
+        "Replace text content through deterministic layout slots",
+        "Keep native PowerPoint objects instead of flattening to images"
+      ]
+    },
+    {
+      "slide_number": 1,
+      "slide_path": "ppt/slides/slide1.xml",
+      "shape_id": 4,
+      "shape_name": "TextBox 3",
+      "shape_path": "4",
+      "role": "title",
+      "action": "replace_text",
+      "original_text": "Northstar growth is slowing",
+      "replacement_text": "Editable PPTX agent pilot",
+      "replacement_lines": [
+        "Editable PPTX agent pilot"
+      ],
+      "capacity_chars": 38,
+      "source_section_heading": "Editable PPTX agent pilot",
+      "source_evidence": [
+        "The pilot proves an agent can read an arbitrary PowerPoint deck, infer its structure, and produce a new editable PPTX without manual PowerPoint cleanup.",
+        "Preserve coordinates, hierarchy, typography, and slide count",
+        "Replace text content through deterministic layout slots",
+        "Keep native PowerPoint objects instead of flattening to images"
+      ]
+    },
+    {
+      "slide_number": 1,
+      "slide_path": "ppt/slides/slide1.xml",
+      "shape_id": 5,
+      "shape_name": "TextBox 4",
+      "shape_path": "5",
+      "role": "body",
+      "action": "replace_text",
+      "original_text": "Revenue quality improved, but acquisition efficiency weakened across the mid-market funnel.",
+      "replacement_text": "Preserve coordinates, hierarchy, typography, and slide count",
+      "replacement_lines": [
+        "Preserve coordinates, hierarchy, typography, and slide count"
+      ],
+      "capacity_chars": 109,
+      "source_section_heading": "Editable PPTX agent pilot",
+      "source_evidence": [
+        "The pilot proves an agent can read an arbitrary PowerPoint deck, infer its structure, and produce a new editable PPTX without manual PowerPoint cleanup.",
+        "Preserve coordinates, hierarchy, typography, and slide count",
+        "Replace text content through deterministic layout slots",
+        "Keep native PowerPoint objects instead of flattening to images"
+      ]
+    },
+    {
+      "slide_number": 1,
+      "slide_path": "ppt/slides/slide1.xml",
+      "shape_id": 7,
+      "shape_name": "TextBox 6",
+      "shape_path": "7",
+      "role": "metric",
+      "action": "replace_text",
+      "original_text": "18%",
+      "replacement_text": "1",
+      "replacement_lines": [
+        "1"
+      ],
+      "capacity_chars": 21,
+      "source_section_heading": "Editable PPTX agent pilot",
+      "source_evidence": [
+        "The pilot proves an agent can read an arbitrary PowerPoint deck, infer its structure, and produce a new editable PPTX without manual PowerPoint cleanup.",
+        "Preserve coordinates, hierarchy, typography, and slide count",
+        "Replace text content through deterministic layout slots",
+        "Keep native PowerPoint objects instead of flattening to images"
+      ]
+    },
+    {
+      "slide_number": 1,
+      "slide_path": "ppt/slides/slide1.xml",
+      "shape_id": 8,
+      "shape_name": "TextBox 7",
+      "shape_path": "8",
+      "role": "label",
+      "action": "replace_text",
+      "original_text": "YoY revenue",
+      "replacement_text": "Preserve coordinates...",
+      "replacement_lines": [
+        "Preserve coordinates..."
+      ],
+      "capacity_chars": 28,
+      "source_section_heading": "Editable PPTX agent pilot",
+      "source_evidence": [
+        "The pilot proves an agent can read an arbitrary PowerPoint deck, infer its structure, and produce a new editable PPTX without manual PowerPoint cleanup.",
+        "Preserve coordinates, hierarchy, typography, and slide count",
+        "Replace text content through deterministic layout slots",
+        "Keep native PowerPoint objects instead of flattening to images"
+      ]
+    },
+    {
+      "slide_number": 1,
+      "slide_path": "ppt/slides/slide1.xml",
+      "shape_id": 10,
+      "shape_name": "TextBox 9",
+      "shape_path": "10",
+      "role": "metric",
+      "action": "replace_text",
+      "original_text": "4.2M",
+      "replacement_text": "2",
+      "replacement_lines": [
+        "2"
+      ],
+      "capacity_chars": 21,
+      "source_section_heading": "Editable PPTX agent pilot",
+      "source_evidence": [
+        "The pilot proves an agent can read an arbitrary PowerPoint deck, infer its structure, and produce a new editable PPTX without manual PowerPoint cleanup.",
+        "Preserve coordinates, hierarchy, typography, and slide count",
+        "Replace text content through deterministic layout slots",
+        "Keep native PowerPoint objects instead of flattening to images"
+      ]
+    },
+    {
+      "slide_number": 1,
+      "slide_path": "ppt/slides/slide1.xml",
+      "shape_id": 11,
+      "shape_name": "TextBox 10",
+      "shape_path": "11",
+      "role": "label",
+      "action": "replace_text",
+      "original_text": "Active users",
+      "replacement_text": "Replace text content...",
+      "replacement_lines": [
+        "Replace text content..."
+      ],
+      "capacity_chars": 28,
+      "source_section_heading": "Editable PPTX agent pilot",
+      "source_evidence": [
+        "The pilot proves an agent can read an arbitrary PowerPoint deck, infer its structure, and produce a new editable PPTX without manual PowerPoint cleanup.",
+        "Preserve coordinates, hierarchy, typography, and slide count",
+        "Replace text content through deterministic layout slots",
+        "Keep native PowerPoint objects instead of flattening to images"
+      ]
+    },
+    {
+      "slide_number": 1,
+      "slide_path": "ppt/slides/slide1.xml",
+      "shape_id": 13,
+      "shape_name": "TextBox 12",
+      "shape_path": "13",
+      "role": "metric",
+      "action": "replace_text",
+      "original_text": "$9.8M",
+      "replacement_text": "3",
+      "replacement_lines": [
+        "3"
+      ],
+      "capacity_chars": 21,
+      "source_section_heading": "Editable PPTX agent pilot",
+      "source_evidence": [
+        "The pilot proves an agent can read an arbitrary PowerPoint deck, infer its structure, and produce a new editable PPTX without manual PowerPoint cleanup.",
+        "Preserve coordinates, hierarchy, typography, and slide count",
+        "Replace text content through deterministic layout slots",
+        "Keep native PowerPoint objects instead of flattening to images"
+      ]
+    },
+    {
+      "slide_number": 1,
+      "slide_path": "ppt/slides/slide1.xml",
+      "shape_id": 14,
+      "shape_name": "TextBox 13",
+      "shape_path": "14",
+      "role": "label",
+      "action": "replace_text",
+      "original_text": "ARR run-rate",
+      "replacement_text": "Keep native PowerPoint...",
+      "replacement_lines": [
+        "Keep native PowerPoint..."
+      ],
+      "capacity_chars": 28,
+      "source_section_heading": "Editable PPTX agent pilot",
+      "source_evidence": [
+        "The pilot proves an agent can read an arbitrary PowerPoint deck, infer its structure, and produce a new editable PPTX without manual PowerPoint cleanup.",
+        "Preserve coordinates, hierarchy, typography, and slide count",
+        "Replace text content through deterministic layout slots",
+        "Keep native PowerPoint objects instead of flattening to images"
+      ]
+    },
+    {
+      "slide_number": 1,
+      "slide_path": "ppt/slides/slide1.xml",
+      "shape_id": 16,
+      "shape_name": "TextBox 15",
+      "shape_path": "16",
+      "role": "callout",
+      "action": "replace_text",
+      "original_text": "Main implication",
+      "replacement_text": "Preserve coordinates...",
+      "replacement_lines": [
+        "Preserve coordinates..."
+      ],
+      "capacity_chars": 28,
+      "source_section_heading": "Editable PPTX agent pilot",
+      "source_evidence": [
+        "The pilot proves an agent can read an arbitrary PowerPoint deck, infer its structure, and produce a new editable PPTX without manual PowerPoint cleanup.",
+        "Preserve coordinates, hierarchy, typography, and slide count",
+        "Replace text content through deterministic layout slots",
+        "Keep native PowerPoint objects instead of flattening to images"
+      ]
+    },
+    {
+      "slide_number": 1,
+      "slide_path": "ppt/slides/slide1.xml",
+      "shape_id": 17,
+      "shape_name": "TextBox 16",
+      "shape_path": "17",
+      "role": "body",
+      "action": "replace_text",
+      "original_text": "Expansion revenue masks top-of-funnel drag\nSales cycle variance widened\nPipeline inspection needs tighter gates",
+      "replacement_text": "Preserve coordinates, hierarchy...\nReplace text content through...\nKeep native PowerPoint objects instead of...",
+      "replacement_lines": [
+        "Preserve coordinates, hierarchy...",
+        "Replace text content through...",
+        "Keep native PowerPoint objects instead of..."
+      ],
+      "capacity_chars": 132,
+      "source_section_heading": "Editable PPTX agent pilot",
+      "source_evidence": [
+        "The pilot proves an agent can read an arbitrary PowerPoint deck, infer its structure, and produce a new editable PPTX without manual PowerPoint cleanup.",
+        "Preserve coordinates, hierarchy, typography, and slide count",
+        "Replace text content through deterministic layout slots",
+        "Keep native PowerPoint objects instead of flattening to images"
+      ]
+    },
+    {
+      "slide_number": 1,
+      "slide_path": "ppt/slides/slide1.xml",
+      "shape_id": 18,
+      "shape_name": "TextBox 17",
+      "shape_path": "18",
+      "role": "footer",
+      "action": "replace_text",
+      "original_text": "Confidential draft - Strategy team",
+      "replacement_text": "Generated by editable PPTX layout agent",
+      "replacement_lines": [
+        "Generated by editable PPTX layout agent"
+      ],
+      "capacity_chars": 46,
+      "source_section_heading": "Editable PPTX agent pilot",
+      "source_evidence": [
+        "The pilot proves an agent can read an arbitrary PowerPoint deck, infer its structure, and produce a new editable PPTX without manual PowerPoint cleanup.",
+        "Preserve coordinates, hierarchy, typography, and slide count",
+        "Replace text content through deterministic layout slots",
+        "Keep native PowerPoint objects instead of flattening to images"
+      ]
+    },
+    {
+      "slide_number": 2,
+      "slide_path": "ppt/slides/slide2.xml",
+      "shape_id": 3,
+      "shape_name": "TextBox 2",
+      "shape_path": "3",
+      "role": "title",
+      "action": "replace_text",
+      "original_text": "Three pressure points define the quarter",
+      "replacement_text": "Extraction and structure",
+      "replacement_lines": [
+        "Extraction and structure"
+      ],
+      "capacity_chars": 52,
+      "source_section_heading": "Extraction and structure",
+      "source_evidence": [
+        "The extractor records slide size, shape IDs, names, coordinates, z-order, placeholder metadata, visual styles, paragraphs, runs, and inferred roles.",
+        "100% of slides are traversed in source order",
+        "4 role signals are combined: placeholder, position, font size, and density",
+        "JSON output makes the agent inspectable before generation"
+      ]
+    },
+    {
+      "slide_number": 2,
+      "slide_path": "ppt/slides/slide2.xml",
+      "shape_id": 4,
+      "shape_name": "TextBox 3",
+      "shape_path": "4",
+      "role": "subtitle",
+      "action": "replace_text",
+      "original_text": "The same story appears across acquisition, activation, and expansion.",
+      "replacement_text": "The extractor records slide size, shape IDs, names, coordinates, z-order...",
+      "replacement_lines": [
+        "The extractor records slide size, shape IDs, names, coordinates, z-order..."
+      ],
+      "capacity_chars": 85,
+      "source_section_heading": "Extraction and structure",
+      "source_evidence": [
+        "The extractor records slide size, shape IDs, names, coordinates, z-order, placeholder metadata, visual styles, paragraphs, runs, and inferred roles.",
+        "100% of slides are traversed in source order",
+        "4 role signals are combined: placeholder, position, font size, and density",
+        "JSON output makes the agent inspectable before generation"
+      ]
+    },
+    {
+      "slide_number": 2,
+      "slide_path": "ppt/slides/slide2.xml",
+      "shape_id": 6,
+      "shape_name": "TextBox 5",
+      "shape_path": "6",
+      "role": "callout",
+      "action": "replace_text",
+      "original_text": "01",
+      "replacement_text": "100% of slides are...",
+      "replacement_lines": [
+        "100% of slides are..."
+      ],
+      "capacity_chars": 22,
+      "source_section_heading": "Extraction and structure",
+      "source_evidence": [
+        "The extractor records slide size, shape IDs, names, coordinates, z-order, placeholder metadata, visual styles, paragraphs, runs, and inferred roles.",
+        "100% of slides are traversed in source order",
+        "4 role signals are combined: placeholder, position, font size, and density",
+        "JSON output makes the agent inspectable before generation"
+      ]
+    },
+    {
+      "slide_number": 2,
+      "slide_path": "ppt/slides/slide2.xml",
+      "shape_id": 7,
+      "shape_name": "TextBox 6",
+      "shape_path": "7",
+      "role": "callout",
+      "action": "replace_text",
+      "original_text": "Acquisition",
+      "replacement_text": "4 role signals are...",
+      "replacement_lines": [
+        "4 role signals are..."
+      ],
+      "capacity_chars": 28,
+      "source_section_heading": "Extraction and structure",
+      "source_evidence": [
+        "The extractor records slide size, shape IDs, names, coordinates, z-order, placeholder metadata, visual styles, paragraphs, runs, and inferred roles.",
+        "100% of slides are traversed in source order",
+        "4 role signals are combined: placeholder, position, font size, and density",
+        "JSON output makes the agent inspectable before generation"
+      ]
+    },
+    {
+      "slide_number": 2,
+      "slide_path": "ppt/slides/slide2.xml",
+      "shape_id": 8,
+      "shape_name": "TextBox 7",
+      "shape_path": "8",
+      "role": "body",
+      "action": "replace_text",
+      "original_text": "CAC increased 12%\nPaid mix became less efficient\nReferral share declined",
+      "replacement_text": "100% of slides are...\n4 role signals are...\nJSON output makes the...",
+      "replacement_lines": [
+        "100% of slides are...",
+        "4 role signals are...",
+        "JSON output makes the..."
+      ],
+      "capacity_chars": 88,
+      "source_section_heading": "Extraction and structure",
+      "source_evidence": [
+        "The extractor records slide size, shape IDs, names, coordinates, z-order, placeholder metadata, visual styles, paragraphs, runs, and inferred roles.",
+        "100% of slides are traversed in source order",
+        "4 role signals are combined: placeholder, position, font size, and density",
+        "JSON output makes the agent inspectable before generation"
+      ]
+    },
+    {
+      "slide_number": 2,
+      "slide_path": "ppt/slides/slide2.xml",
+      "shape_id": 10,
+      "shape_name": "TextBox 9",
+      "shape_path": "10",
+      "role": "callout",
+      "action": "replace_text",
+      "original_text": "02",
+      "replacement_text": "JSON output makes...",
+      "replacement_lines": [
+        "JSON output makes..."
+      ],
+      "capacity_chars": 22,
+      "source_section_heading": "Extraction and structure",
+      "source_evidence": [
+        "The extractor records slide size, shape IDs, names, coordinates, z-order, placeholder metadata, visual styles, paragraphs, runs, and inferred roles.",
+        "100% of slides are traversed in source order",
+        "4 role signals are combined: placeholder, position, font size, and density",
+        "JSON output makes the agent inspectable before generation"
+      ]
+    },
+    {
+      "slide_number": 2,
+      "slide_path": "ppt/slides/slide2.xml",
+      "shape_id": 11,
+      "shape_name": "TextBox 10",
+      "shape_path": "11",
+      "role": "callout",
+      "action": "replace_text",
+      "original_text": "Activation",
+      "replacement_text": "Unknown visual objects...",
+      "replacement_lines": [
+        "Unknown visual objects..."
+      ],
+      "capacity_chars": 28,
+      "source_section_heading": "Extraction and structure",
+      "source_evidence": [
+        "The extractor records slide size, shape IDs, names, coordinates, z-order, placeholder metadata, visual styles, paragraphs, runs, and inferred roles.",
+        "100% of slides are traversed in source order",
+        "4 role signals are combined: placeholder, position, font size, and density",
+        "JSON output makes the agent inspectable before generation"
+      ]
+    },
+    {
+      "slide_number": 2,
+      "slide_path": "ppt/slides/slide2.xml",
+      "shape_id": 12,
+      "shape_name": "TextBox 11",
+      "shape_path": "12",
+      "role": "body",
+      "action": "replace_text",
+      "original_text": "Onboarding completion stalled\nTime-to-value rose\nTraining content underused",
+      "replacement_text": "100% of slides are...\n4 role signals are...\nJSON output makes the agent...",
+      "replacement_lines": [
+        "100% of slides are...",
+        "4 role signals are...",
+        "JSON output makes the agent..."
+      ],
+      "capacity_chars": 92,
+      "source_section_heading": "Extraction and structure",
+      "source_evidence": [
+        "The extractor records slide size, shape IDs, names, coordinates, z-order, placeholder metadata, visual styles, paragraphs, runs, and inferred roles.",
+        "100% of slides are traversed in source order",
+        "4 role signals are combined: placeholder, position, font size, and density",
+        "JSON output makes the agent inspectable before generation"
+      ]
+    },
+    {
+      "slide_number": 2,
+      "slide_path": "ppt/slides/slide2.xml",
+      "shape_id": 14,
+      "shape_name": "TextBox 13",
+      "shape_path": "14",
+      "role": "callout",
+      "action": "replace_text",
+      "original_text": "03",
+      "replacement_text": "100% of slides are...",
+      "replacement_lines": [
+        "100% of slides are..."
+      ],
+      "capacity_chars": 22,
+      "source_section_heading": "Extraction and structure",
+      "source_evidence": [
+        "The extractor records slide size, shape IDs, names, coordinates, z-order, placeholder metadata, visual styles, paragraphs, runs, and inferred roles.",
+        "100% of slides are traversed in source order",
+        "4 role signals are combined: placeholder, position, font size, and density",
+        "JSON output makes the agent inspectable before generation"
+      ]
+    },
+    {
+      "slide_number": 2,
+      "slide_path": "ppt/slides/slide2.xml",
+      "shape_id": 15,
+      "shape_name": "TextBox 14",
+      "shape_path": "15",
+      "role": "callout",
+      "action": "replace_text",
+      "original_text": "Expansion",
+      "replacement_text": "4 role signals are...",
+      "replacement_lines": [
+        "4 role signals are..."
+      ],
+      "capacity_chars": 28,
+      "source_section_heading": "Extraction and structure",
+      "source_evidence": [
+        "The extractor records slide size, shape IDs, names, coordinates, z-order, placeholder metadata, visual styles, paragraphs, runs, and inferred roles.",
+        "100% of slides are traversed in source order",
+        "4 role signals are combined: placeholder, position, font size, and density",
+        "JSON output makes the agent inspectable before generation"
+      ]
+    },
+    {
+      "slide_number": 2,
+      "slide_path": "ppt/slides/slide2.xml",
+      "shape_id": 16,
+      "shape_name": "TextBox 15",
+      "shape_path": "16",
+      "role": "body",
+      "action": "replace_text",
+      "original_text": "Cross-sell rose 9%\nRenewal risk concentrated\nEnterprise retained momentum",
+      "replacement_text": "100% of slides are...\n4 role signals are...\nJSON output makes the...",
+      "replacement_lines": [
+        "100% of slides are...",
+        "4 role signals are...",
+        "JSON output makes the..."
+      ],
+      "capacity_chars": 89,
+      "source_section_heading": "Extraction and structure",
+      "source_evidence": [
+        "The extractor records slide size, shape IDs, names, coordinates, z-order, placeholder metadata, visual styles, paragraphs, runs, and inferred roles.",
+        "100% of slides are traversed in source order",
+        "4 role signals are combined: placeholder, position, font size, and density",
+        "JSON output makes the agent inspectable before generation"
+      ]
+    },
+    {
+      "slide_number": 2,
+      "slide_path": "ppt/slides/slide2.xml",
+      "shape_id": 17,
+      "shape_name": "TextBox 16",
+      "shape_path": "17",
+      "role": "footer",
+      "action": "replace_text",
+      "original_text": "Source: internal CRM, product analytics, finance model",
+      "replacement_text": "Generated by editable PPTX layout agent",
+      "replacement_lines": [
+        "Generated by editable PPTX layout agent"
+      ],
+      "capacity_chars": 68,
+      "source_section_heading": "Extraction and structure",
+      "source_evidence": [
+        "The extractor records slide size, shape IDs, names, coordinates, z-order, placeholder metadata, visual styles, paragraphs, runs, and inferred roles.",
+        "100% of slides are traversed in source order",
+        "4 role signals are combined: placeholder, position, font size, and density",
+        "JSON output makes the agent inspectable before generation"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "slide_path": "ppt/slides/slide3.xml",
+      "shape_id": 2,
+      "shape_name": "TextBox 1",
+      "shape_path": "2",
+      "role": "title",
+      "action": "replace_text",
+      "original_text": "Segment momentum diverged sharply",
+      "replacement_text": "Mapping and generation",
+      "replacement_lines": [
+        "Mapping and generation"
+      ],
+      "capacity_chars": 44,
+      "source_section_heading": "Mapping and generation",
+      "source_evidence": [
+        "The mapper compacts new source content into the available text containers while respecting the original visual hierarchy and text capacity.",
+        "0 manual edits are required after the pipeline runs",
+        "3 repair paths are supported: trim content, reduce lines, or preserve source visual",
+        "Output text is written into native PPTX XML text bodies"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "slide_path": "ppt/slides/slide3.xml",
+      "shape_id": 3,
+      "shape_name": "TextBox 2",
+      "shape_path": "3",
+      "role": "body",
+      "action": "replace_text",
+      "original_text": "Enterprise accounts offset SMB contraction, creating a cleaner but narrower growth base.",
+      "replacement_text": "0 manual edits are required after the pipeline runs",
+      "replacement_lines": [
+        "0 manual edits are required after the pipeline runs"
+      ],
+      "capacity_chars": 106,
+      "source_section_heading": "Mapping and generation",
+      "source_evidence": [
+        "The mapper compacts new source content into the available text containers while respecting the original visual hierarchy and text capacity.",
+        "0 manual edits are required after the pipeline runs",
+        "3 repair paths are supported: trim content, reduce lines, or preserve source visual",
+        "Output text is written into native PPTX XML text bodies"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "slide_path": "ppt/slides/slide3.xml",
+      "shape_id": 5,
+      "shape_name": "TextBox 4",
+      "shape_path": "5",
+      "role": "subtitle",
+      "action": "replace_text",
+      "original_text": "Readout",
+      "replacement_text": "The mapper compacts new...",
+      "replacement_lines": [
+        "The mapper compacts new..."
+      ],
+      "capacity_chars": 28,
+      "source_section_heading": "Mapping and generation",
+      "source_evidence": [
+        "The mapper compacts new source content into the available text containers while respecting the original visual hierarchy and text capacity.",
+        "0 manual edits are required after the pipeline runs",
+        "3 repair paths are supported: trim content, reduce lines, or preserve source visual",
+        "Output text is written into native PPTX XML text bodies"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "slide_path": "ppt/slides/slide3.xml",
+      "shape_id": 6,
+      "shape_name": "TextBox 5",
+      "shape_path": "6",
+      "role": "body",
+      "action": "replace_text",
+      "original_text": "Enterprise adoption widened\nSMB churn stayed elevated\nPartner channel became volatile",
+      "replacement_text": "0 manual edits are required...\n3 repair paths are supported...\nOutput text is written into...",
+      "replacement_lines": [
+        "0 manual edits are required...",
+        "3 repair paths are supported...",
+        "Output text is written into..."
+      ],
+      "capacity_chars": 103,
+      "source_section_heading": "Mapping and generation",
+      "source_evidence": [
+        "The mapper compacts new source content into the available text containers while respecting the original visual hierarchy and text capacity.",
+        "0 manual edits are required after the pipeline runs",
+        "3 repair paths are supported: trim content, reduce lines, or preserve source visual",
+        "Output text is written into native PPTX XML text bodies"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "slide_path": "ppt/slides/slide3.xml",
+      "shape_id": 7,
+      "shape_name": "TextBox 6",
+      "shape_path": "7",
+      "role": "label",
+      "action": "replace_text",
+      "original_text": "Enterprise",
+      "replacement_text": "Mapping and generation",
+      "replacement_lines": [
+        "Mapping and generation"
+      ],
+      "capacity_chars": 28,
+      "source_section_heading": "Mapping and generation",
+      "source_evidence": [
+        "The mapper compacts new source content into the available text containers while respecting the original visual hierarchy and text capacity.",
+        "0 manual edits are required after the pipeline runs",
+        "3 repair paths are supported: trim content, reduce lines, or preserve source visual",
+        "Output text is written into native PPTX XML text bodies"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "slide_path": "ppt/slides/slide3.xml",
+      "shape_id": 10,
+      "shape_name": "TextBox 9",
+      "shape_path": "10",
+      "role": "callout",
+      "action": "replace_text",
+      "original_text": "+32%",
+      "replacement_text": "3 repair paths are...",
+      "replacement_lines": [
+        "3 repair paths are..."
+      ],
+      "capacity_chars": 21,
+      "source_section_heading": "Mapping and generation",
+      "source_evidence": [
+        "The mapper compacts new source content into the available text containers while respecting the original visual hierarchy and text capacity.",
+        "0 manual edits are required after the pipeline runs",
+        "3 repair paths are supported: trim content, reduce lines, or preserve source visual",
+        "Output text is written into native PPTX XML text bodies"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "slide_path": "ppt/slides/slide3.xml",
+      "shape_id": 11,
+      "shape_name": "TextBox 10",
+      "shape_path": "11",
+      "role": "label",
+      "action": "replace_text",
+      "original_text": "Mid-market",
+      "replacement_text": "3 repair paths are...",
+      "replacement_lines": [
+        "3 repair paths are..."
+      ],
+      "capacity_chars": 28,
+      "source_section_heading": "Mapping and generation",
+      "source_evidence": [
+        "The mapper compacts new source content into the available text containers while respecting the original visual hierarchy and text capacity.",
+        "0 manual edits are required after the pipeline runs",
+        "3 repair paths are supported: trim content, reduce lines, or preserve source visual",
+        "Output text is written into native PPTX XML text bodies"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "slide_path": "ppt/slides/slide3.xml",
+      "shape_id": 14,
+      "shape_name": "TextBox 13",
+      "shape_path": "14",
+      "role": "callout",
+      "action": "replace_text",
+      "original_text": "+11%",
+      "replacement_text": "Existing masters...",
+      "replacement_lines": [
+        "Existing masters..."
+      ],
+      "capacity_chars": 21,
+      "source_section_heading": "Mapping and generation",
+      "source_evidence": [
+        "The mapper compacts new source content into the available text containers while respecting the original visual hierarchy and text capacity.",
+        "0 manual edits are required after the pipeline runs",
+        "3 repair paths are supported: trim content, reduce lines, or preserve source visual",
+        "Output text is written into native PPTX XML text bodies"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "slide_path": "ppt/slides/slide3.xml",
+      "shape_id": 15,
+      "shape_name": "TextBox 14",
+      "shape_path": "15",
+      "role": "label",
+      "action": "replace_text",
+      "original_text": "SMB",
+      "replacement_text": "Existing masters, fills...",
+      "replacement_lines": [
+        "Existing masters, fills..."
+      ],
+      "capacity_chars": 28,
+      "source_section_heading": "Mapping and generation",
+      "source_evidence": [
+        "The mapper compacts new source content into the available text containers while respecting the original visual hierarchy and text capacity.",
+        "0 manual edits are required after the pipeline runs",
+        "3 repair paths are supported: trim content, reduce lines, or preserve source visual",
+        "Output text is written into native PPTX XML text bodies"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "slide_path": "ppt/slides/slide3.xml",
+      "shape_id": 18,
+      "shape_name": "TextBox 17",
+      "shape_path": "18",
+      "role": "callout",
+      "action": "replace_text",
+      "original_text": "-7%",
+      "replacement_text": "3 repair paths are...",
+      "replacement_lines": [
+        "3 repair paths are..."
+      ],
+      "capacity_chars": 21,
+      "source_section_heading": "Mapping and generation",
+      "source_evidence": [
+        "The mapper compacts new source content into the available text containers while respecting the original visual hierarchy and text capacity.",
+        "0 manual edits are required after the pipeline runs",
+        "3 repair paths are supported: trim content, reduce lines, or preserve source visual",
+        "Output text is written into native PPTX XML text bodies"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "slide_path": "ppt/slides/slide3.xml",
+      "shape_id": 19,
+      "shape_name": "TextBox 18",
+      "shape_path": "19",
+      "role": "callout",
+      "action": "replace_text",
+      "original_text": "Visual hierarchy: chart first, diagnostic note second, action footer last.",
+      "replacement_text": "Output text is written into native PPTX XML text bodies",
+      "replacement_lines": [
+        "Output text is written into native PPTX XML text bodies"
+      ],
+      "capacity_chars": 90,
+      "source_section_heading": "Mapping and generation",
+      "source_evidence": [
+        "The mapper compacts new source content into the available text containers while respecting the original visual hierarchy and text capacity.",
+        "0 manual edits are required after the pipeline runs",
+        "3 repair paths are supported: trim content, reduce lines, or preserve source visual",
+        "Output text is written into native PPTX XML text bodies"
+      ]
+    },
+    {
+      "slide_number": 3,
+      "slide_path": "ppt/slides/slide3.xml",
+      "shape_id": 20,
+      "shape_name": "TextBox 19",
+      "shape_path": "20",
+      "role": "footer",
+      "action": "replace_text",
+      "original_text": "Editable bars built from PowerPoint shapes",
+      "replacement_text": "Generated by editable PPTX layout agent",
+      "replacement_lines": [
+        "Generated by editable PPTX layout agent"
+      ],
+      "capacity_chars": 55,
+      "source_section_heading": "Mapping and generation",
+      "source_evidence": [
+        "The mapper compacts new source content into the available text containers while respecting the original visual hierarchy and text capacity.",
+        "0 manual edits are required after the pipeline runs",
+        "3 repair paths are supported: trim content, reduce lines, or preserve source visual",
+        "Output text is written into native PPTX XML text bodies"
+      ]
+    },
+    {
+      "slide_number": 4,
+      "slide_path": "ppt/slides/slide4.xml",
+      "shape_id": 2,
+      "shape_name": "TextBox 1",
+      "shape_path": "2",
+      "role": "title",
+      "action": "replace_text",
+      "original_text": "Recommended next moves",
+      "replacement_text": "Validation gates",
+      "replacement_lines": [
+        "Validation gates"
+      ],
+      "capacity_chars": 32,
+      "source_section_heading": "Validation gates",
+      "source_evidence": [
+        "The validator blocks submission when a generated deck loses editability, changes geometry, drops shapes, or leaves mapped text unchanged.",
+        "11 validation gates run before the deck is accepted",
+        "94% or better layout fidelity is expected for normal text rewrites",
+        "The report separates blocking failures from non-blocking warnings"
+      ]
+    },
+    {
+      "slide_number": 4,
+      "slide_path": "ppt/slides/slide4.xml",
+      "shape_id": 3,
+      "shape_name": "TextBox 2",
+      "shape_path": "3",
+      "role": "subtitle",
+      "action": "replace_text",
+      "original_text": "Protect enterprise momentum while rebuilding acquisition discipline.",
+      "replacement_text": "The validator blocks submission when a generated deck loses editability, changes...",
+      "replacement_lines": [
+        "The validator blocks submission when a generated deck loses editability, changes..."
+      ],
+      "capacity_chars": 84,
+      "source_section_heading": "Validation gates",
+      "source_evidence": [
+        "The validator blocks submission when a generated deck loses editability, changes geometry, drops shapes, or leaves mapped text unchanged.",
+        "11 validation gates run before the deck is accepted",
+        "94% or better layout fidelity is expected for normal text rewrites",
+        "The report separates blocking failures from non-blocking warnings"
+      ]
+    },
+    {
+      "slide_number": 4,
+      "slide_path": "ppt/slides/slide4.xml",
+      "shape_id": 6,
+      "shape_name": "TextBox 5",
+      "shape_path": "6",
+      "role": "label",
+      "action": "replace_text",
+      "original_text": "Decision",
+      "replacement_text": "Validation gates",
+      "replacement_lines": [
+        "Validation gates"
+      ],
+      "capacity_chars": 28,
+      "source_section_heading": "Validation gates",
+      "source_evidence": [
+        "The validator blocks submission when a generated deck loses editability, changes geometry, drops shapes, or leaves mapped text unchanged.",
+        "11 validation gates run before the deck is accepted",
+        "94% or better layout fidelity is expected for normal text rewrites",
+        "The report separates blocking failures from non-blocking warnings"
+      ]
+    },
+    {
+      "slide_number": 4,
+      "slide_path": "ppt/slides/slide4.xml",
+      "shape_id": 7,
+      "shape_name": "TextBox 6",
+      "shape_path": "7",
+      "role": "callout",
+      "action": "replace_text",
+      "original_text": "Shift budget toward partner-qualified enterprise accounts",
+      "replacement_text": "94% or better layout fidelity is expected for normal text rewrites",
+      "replacement_lines": [
+        "94% or better layout fidelity is expected for normal text rewrites"
+      ],
+      "capacity_chars": 71,
+      "source_section_heading": "Validation gates",
+      "source_evidence": [
+        "The validator blocks submission when a generated deck loses editability, changes geometry, drops shapes, or leaves mapped text unchanged.",
+        "11 validation gates run before the deck is accepted",
+        "94% or better layout fidelity is expected for normal text rewrites",
+        "The report separates blocking failures from non-blocking warnings"
+      ]
+    },
+    {
+      "slide_number": 4,
+      "slide_path": "ppt/slides/slide4.xml",
+      "shape_id": 10,
+      "shape_name": "TextBox 9",
+      "shape_path": "10",
+      "role": "label",
+      "action": "replace_text",
+      "original_text": "Risk",
+      "replacement_text": "94% or better layout...",
+      "replacement_lines": [
+        "94% or better layout..."
+      ],
+      "capacity_chars": 28,
+      "source_section_heading": "Validation gates",
+      "source_evidence": [
+        "The validator blocks submission when a generated deck loses editability, changes geometry, drops shapes, or leaves mapped text unchanged.",
+        "11 validation gates run before the deck is accepted",
+        "94% or better layout fidelity is expected for normal text rewrites",
+        "The report separates blocking failures from non-blocking warnings"
+      ]
+    },
+    {
+      "slide_number": 4,
+      "slide_path": "ppt/slides/slide4.xml",
+      "shape_id": 11,
+      "shape_name": "TextBox 10",
+      "shape_path": "11",
+      "role": "callout",
+      "action": "replace_text",
+      "original_text": "SMB churn will obscure the benefit unless tracked separately",
+      "replacement_text": "The package is reproducible from a single CLI command",
+      "replacement_lines": [
+        "The package is reproducible from a single CLI command"
+      ],
+      "capacity_chars": 75,
+      "source_section_heading": "Validation gates",
+      "source_evidence": [
+        "The validator blocks submission when a generated deck loses editability, changes geometry, drops shapes, or leaves mapped text unchanged.",
+        "11 validation gates run before the deck is accepted",
+        "94% or better layout fidelity is expected for normal text rewrites",
+        "The report separates blocking failures from non-blocking warnings"
+      ]
+    },
+    {
+      "slide_number": 4,
+      "slide_path": "ppt/slides/slide4.xml",
+      "shape_id": 14,
+      "shape_name": "TextBox 13",
+      "shape_path": "14",
+      "role": "label",
+      "action": "replace_text",
+      "original_text": "Next action",
+      "replacement_text": "The package is...",
+      "replacement_lines": [
+        "The package is..."
+      ],
+      "capacity_chars": 28,
+      "source_section_heading": "Validation gates",
+      "source_evidence": [
+        "The validator blocks submission when a generated deck loses editability, changes geometry, drops shapes, or leaves mapped text unchanged.",
+        "11 validation gates run before the deck is accepted",
+        "94% or better layout fidelity is expected for normal text rewrites",
+        "The report separates blocking failures from non-blocking warnings"
+      ]
+    },
+    {
+      "slide_number": 4,
+      "slide_path": "ppt/slides/slide4.xml",
+      "shape_id": 15,
+      "shape_name": "TextBox 14",
+      "shape_path": "15",
+      "role": "callout",
+      "action": "replace_text",
+      "original_text": "Install weekly pipeline QA with owner-level accountability",
+      "replacement_text": "94% or better layout fidelity is expected for normal text rewrites",
+      "replacement_lines": [
+        "94% or better layout fidelity is expected for normal text rewrites"
+      ],
+      "capacity_chars": 72,
+      "source_section_heading": "Validation gates",
+      "source_evidence": [
+        "The validator blocks submission when a generated deck loses editability, changes geometry, drops shapes, or leaves mapped text unchanged.",
+        "11 validation gates run before the deck is accepted",
+        "94% or better layout fidelity is expected for normal text rewrites",
+        "The report separates blocking failures from non-blocking warnings"
+      ]
+    },
+    {
+      "slide_number": 4,
+      "slide_path": "ppt/slides/slide4.xml",
+      "shape_id": 16,
+      "shape_name": "TextBox 15",
+      "shape_path": "16",
+      "role": "footer",
+      "action": "replace_text",
+      "original_text": "Decision draft for leadership discussion",
+      "replacement_text": "Generated by editable PPTX layout agent",
+      "replacement_lines": [
+        "Generated by editable PPTX layout agent"
+      ],
+      "capacity_chars": 52,
+      "source_section_heading": "Validation gates",
+      "source_evidence": [
+        "The validator blocks submission when a generated deck loses editability, changes geometry, drops shapes, or leaves mapped text unchanged.",
+        "11 validation gates run before the deck is accepted",
+        "94% or better layout fidelity is expected for normal text rewrites",
+        "The report separates blocking failures from non-blocking warnings"
+      ]
+    }
+  ],
+  "preserved_visual_elements": []
+}

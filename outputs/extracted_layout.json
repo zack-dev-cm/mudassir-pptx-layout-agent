@@ -1,0 +1,4443 @@
+{
+  "schema": "pptx_layout_agent.layout.v1",
+  "source_file": "/Users/zack/Documents/GitHub/upwork_management/test_tasks/mudassir_pptx_agent_2026-05-08/subagent_review/outputs/demo_source_unseen_like.pptx",
+  "source_sha256": "3292b133daf75ae779af6cfaf09d45ee09c114abf55593b84ad123de5329c22e",
+  "generated_at_utc": "2026-05-08T03:47:07.203744+00:00",
+  "slide_size": {
+    "cx": 12191695,
+    "cy": 6858000,
+    "width_in": 13.333,
+    "height_in": 7.5
+  },
+  "slide_count": 4,
+  "slides": [
+    {
+      "slide_number": 1,
+      "slide_path": "ppt/slides/slide1.xml",
+      "shape_count": 17,
+      "text_shape_count": 12,
+      "shapes": [
+        {
+          "shape_id": 2,
+          "shape_name": "Rectangle 1",
+          "description": "",
+          "shape_path": "2",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 2,
+          "geometry": {
+            "x": 0,
+            "y": 0,
+            "cx": 12191695,
+            "cy": 128016,
+            "x_in": 0.0,
+            "y_in": 0.0,
+            "w_in": 13.333,
+            "h_in": 0.14,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#E8A93E",
+            "line": {
+              "width": null
+            }
+          },
+          "has_text": false,
+          "text": {
+            "full_text": "",
+            "paragraphs": [
+              {
+                "text": "",
+                "level": null,
+                "alignment": "ctr",
+                "run_count": 0,
+                "runs": []
+              }
+            ],
+            "font_profile": {
+              "fonts": [],
+              "colors": [],
+              "bold_values": [],
+              "italic_values": [],
+              "min_size_pt": null,
+              "max_size_pt": null,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "visual"
+        },
+        {
+          "shape_id": 3,
+          "shape_name": "TextBox 2",
+          "description": "",
+          "shape_path": "3",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 3,
+          "geometry": {
+            "x": 685800,
+            "y": 502920,
+            "cx": 2743200,
+            "cy": 274320,
+            "x_in": 0.75,
+            "y_in": 0.55,
+            "w_in": 3.0,
+            "h_in": 0.3,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#E8A93E",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "Q4 OPERATING REVIEW",
+            "paragraphs": [
+              {
+                "text": "Q4 OPERATING REVIEW",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Q4 OPERATING REVIEW",
+                    "style": {
+                      "size_pt": 11.0,
+                      "font": "Aptos",
+                      "bold": "1",
+                      "italic": null,
+                      "color": "#E8A93E"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#E8A93E"
+              ],
+              "bold_values": [
+                "1"
+              ],
+              "italic_values": [],
+              "min_size_pt": 11.0,
+              "max_size_pt": 11.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "label"
+        },
+        {
+          "shape_id": 4,
+          "shape_name": "TextBox 3",
+          "description": "",
+          "shape_path": "4",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 4,
+          "geometry": {
+            "x": 658368,
+            "y": 1005840,
+            "cx": 7498079,
+            "cy": 1097280,
+            "x_in": 0.72,
+            "y_in": 1.1,
+            "w_in": 8.2,
+            "h_in": 1.2,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#FFFFFF",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "Northstar growth is slowing",
+            "paragraphs": [
+              {
+                "text": "Northstar growth is slowing",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Northstar growth is slowing",
+                    "style": {
+                      "size_pt": 43.0,
+                      "font": "Aptos Display",
+                      "bold": "1",
+                      "italic": null,
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos Display"
+              ],
+              "colors": [
+                "#FFFFFF"
+              ],
+              "bold_values": [
+                "1"
+              ],
+              "italic_values": [],
+              "min_size_pt": 43.0,
+              "max_size_pt": 43.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "title"
+        },
+        {
+          "shape_id": 5,
+          "shape_name": "TextBox 4",
+          "description": "",
+          "shape_path": "5",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 5,
+          "geometry": {
+            "x": 713232,
+            "y": 2029968,
+            "cx": 6583680,
+            "cy": 731520,
+            "x_in": 0.78,
+            "y_in": 2.22,
+            "w_in": 7.2,
+            "h_in": 0.8,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#CDD8E4",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "Revenue quality improved, but acquisition efficiency weakened across the mid-market funnel.",
+            "paragraphs": [
+              {
+                "text": "Revenue quality improved, but acquisition efficiency weakened across the mid-market funnel.",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Revenue quality improved, but acquisition efficiency weakened across the mid-market funnel.",
+                    "style": {
+                      "size_pt": 18.0,
+                      "font": "Aptos",
+                      "bold": "0",
+                      "italic": null,
+                      "color": "#CDD8E4"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#CDD8E4"
+              ],
+              "bold_values": [
+                "0"
+              ],
+              "italic_values": [],
+              "min_size_pt": 18.0,
+              "max_size_pt": 18.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "body"
+        },
+        {
+          "shape_id": 6,
+          "shape_name": "Rounded Rectangle 5",
+          "description": "",
+          "shape_path": "6",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 6,
+          "geometry": {
+            "x": 749808,
+            "y": 4251960,
+            "cx": 1691640,
+            "cy": 1078992,
+            "x_in": 0.82,
+            "y_in": 4.65,
+            "w_in": 1.85,
+            "h_in": 1.18,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#1B324C",
+            "line": {
+              "width": "12700"
+            }
+          },
+          "has_text": false,
+          "text": {
+            "full_text": "",
+            "paragraphs": [
+              {
+                "text": "",
+                "level": null,
+                "alignment": "ctr",
+                "run_count": 0,
+                "runs": []
+              }
+            ],
+            "font_profile": {
+              "fonts": [],
+              "colors": [],
+              "bold_values": [],
+              "italic_values": [],
+              "min_size_pt": null,
+              "max_size_pt": null,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "visual"
+        },
+        {
+          "shape_id": 7,
+          "shape_name": "TextBox 6",
+          "description": "",
+          "shape_path": "7",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 7,
+          "geometry": {
+            "x": 932688,
+            "y": 4434840,
+            "cx": 1188720,
+            "cy": 320040,
+            "x_in": 1.02,
+            "y_in": 4.85,
+            "w_in": 1.3,
+            "h_in": 0.35,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#FFFFFF",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "18%",
+            "paragraphs": [
+              {
+                "text": "18%",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "18%",
+                    "style": {
+                      "size_pt": 25.0,
+                      "font": "Aptos Display",
+                      "bold": "1",
+                      "italic": null,
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos Display"
+              ],
+              "colors": [
+                "#FFFFFF"
+              ],
+              "bold_values": [
+                "1"
+              ],
+              "italic_values": [],
+              "min_size_pt": 25.0,
+              "max_size_pt": 25.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "metric"
+        },
+        {
+          "shape_id": 8,
+          "shape_name": "TextBox 7",
+          "description": "",
+          "shape_path": "8",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 8,
+          "geometry": {
+            "x": 932688,
+            "y": 4828032,
+            "cx": 1234440,
+            "cy": 237744,
+            "x_in": 1.02,
+            "y_in": 5.28,
+            "w_in": 1.35,
+            "h_in": 0.26,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#B8C5D4",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "YoY revenue",
+            "paragraphs": [
+              {
+                "text": "YoY revenue",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "YoY revenue",
+                    "style": {
+                      "size_pt": 10.0,
+                      "font": "Aptos",
+                      "bold": "0",
+                      "italic": null,
+                      "color": "#B8C5D4"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#B8C5D4"
+              ],
+              "bold_values": [
+                "0"
+              ],
+              "italic_values": [],
+              "min_size_pt": 10.0,
+              "max_size_pt": 10.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "label"
+        },
+        {
+          "shape_id": 9,
+          "shape_name": "Rounded Rectangle 8",
+          "description": "",
+          "shape_path": "9",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 9,
+          "geometry": {
+            "x": 2788920,
+            "y": 4251960,
+            "cx": 1691640,
+            "cy": 1078992,
+            "x_in": 3.05,
+            "y_in": 4.65,
+            "w_in": 1.85,
+            "h_in": 1.18,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#1B324C",
+            "line": {
+              "width": "12700"
+            }
+          },
+          "has_text": false,
+          "text": {
+            "full_text": "",
+            "paragraphs": [
+              {
+                "text": "",
+                "level": null,
+                "alignment": "ctr",
+                "run_count": 0,
+                "runs": []
+              }
+            ],
+            "font_profile": {
+              "fonts": [],
+              "colors": [],
+              "bold_values": [],
+              "italic_values": [],
+              "min_size_pt": null,
+              "max_size_pt": null,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "visual"
+        },
+        {
+          "shape_id": 10,
+          "shape_name": "TextBox 9",
+          "description": "",
+          "shape_path": "10",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 10,
+          "geometry": {
+            "x": 2971800,
+            "y": 4434840,
+            "cx": 1188720,
+            "cy": 320040,
+            "x_in": 3.25,
+            "y_in": 4.85,
+            "w_in": 1.3,
+            "h_in": 0.35,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#FFFFFF",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "4.2M",
+            "paragraphs": [
+              {
+                "text": "4.2M",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "4.2M",
+                    "style": {
+                      "size_pt": 25.0,
+                      "font": "Aptos Display",
+                      "bold": "1",
+                      "italic": null,
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos Display"
+              ],
+              "colors": [
+                "#FFFFFF"
+              ],
+              "bold_values": [
+                "1"
+              ],
+              "italic_values": [],
+              "min_size_pt": 25.0,
+              "max_size_pt": 25.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "metric"
+        },
+        {
+          "shape_id": 11,
+          "shape_name": "TextBox 10",
+          "description": "",
+          "shape_path": "11",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 11,
+          "geometry": {
+            "x": 2971800,
+            "y": 4828032,
+            "cx": 1234440,
+            "cy": 237744,
+            "x_in": 3.25,
+            "y_in": 5.28,
+            "w_in": 1.35,
+            "h_in": 0.26,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#B8C5D4",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "Active users",
+            "paragraphs": [
+              {
+                "text": "Active users",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Active users",
+                    "style": {
+                      "size_pt": 10.0,
+                      "font": "Aptos",
+                      "bold": "0",
+                      "italic": null,
+                      "color": "#B8C5D4"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#B8C5D4"
+              ],
+              "bold_values": [
+                "0"
+              ],
+              "italic_values": [],
+              "min_size_pt": 10.0,
+              "max_size_pt": 10.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "label"
+        },
+        {
+          "shape_id": 12,
+          "shape_name": "Rounded Rectangle 11",
+          "description": "",
+          "shape_path": "12",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 12,
+          "geometry": {
+            "x": 4828032,
+            "y": 4251960,
+            "cx": 1691640,
+            "cy": 1078992,
+            "x_in": 5.28,
+            "y_in": 4.65,
+            "w_in": 1.85,
+            "h_in": 1.18,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#1B324C",
+            "line": {
+              "width": "12700"
+            }
+          },
+          "has_text": false,
+          "text": {
+            "full_text": "",
+            "paragraphs": [
+              {
+                "text": "",
+                "level": null,
+                "alignment": "ctr",
+                "run_count": 0,
+                "runs": []
+              }
+            ],
+            "font_profile": {
+              "fonts": [],
+              "colors": [],
+              "bold_values": [],
+              "italic_values": [],
+              "min_size_pt": null,
+              "max_size_pt": null,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "visual"
+        },
+        {
+          "shape_id": 13,
+          "shape_name": "TextBox 12",
+          "description": "",
+          "shape_path": "13",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 13,
+          "geometry": {
+            "x": 5010912,
+            "y": 4434840,
+            "cx": 1188720,
+            "cy": 320040,
+            "x_in": 5.48,
+            "y_in": 4.85,
+            "w_in": 1.3,
+            "h_in": 0.35,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#FFFFFF",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "$9.8M",
+            "paragraphs": [
+              {
+                "text": "$9.8M",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "$9.8M",
+                    "style": {
+                      "size_pt": 25.0,
+                      "font": "Aptos Display",
+                      "bold": "1",
+                      "italic": null,
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos Display"
+              ],
+              "colors": [
+                "#FFFFFF"
+              ],
+              "bold_values": [
+                "1"
+              ],
+              "italic_values": [],
+              "min_size_pt": 25.0,
+              "max_size_pt": 25.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "metric"
+        },
+        {
+          "shape_id": 14,
+          "shape_name": "TextBox 13",
+          "description": "",
+          "shape_path": "14",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 14,
+          "geometry": {
+            "x": 5010912,
+            "y": 4828032,
+            "cx": 1234440,
+            "cy": 237744,
+            "x_in": 5.48,
+            "y_in": 5.28,
+            "w_in": 1.35,
+            "h_in": 0.26,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#B8C5D4",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "ARR run-rate",
+            "paragraphs": [
+              {
+                "text": "ARR run-rate",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "ARR run-rate",
+                    "style": {
+                      "size_pt": 10.0,
+                      "font": "Aptos",
+                      "bold": "0",
+                      "italic": null,
+                      "color": "#B8C5D4"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#B8C5D4"
+              ],
+              "bold_values": [
+                "0"
+              ],
+              "italic_values": [],
+              "min_size_pt": 10.0,
+              "max_size_pt": 10.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "label"
+        },
+        {
+          "shape_id": 15,
+          "shape_name": "Rounded Rectangle 14",
+          "description": "",
+          "shape_path": "15",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 15,
+          "geometry": {
+            "x": 8458200,
+            "y": 868680,
+            "cx": 2880360,
+            "cy": 4663440,
+            "x_in": 9.25,
+            "y_in": 0.95,
+            "w_in": 3.15,
+            "h_in": 5.1,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#142C43",
+            "line": {
+              "width": "12700"
+            }
+          },
+          "has_text": false,
+          "text": {
+            "full_text": "",
+            "paragraphs": [
+              {
+                "text": "",
+                "level": null,
+                "alignment": "ctr",
+                "run_count": 0,
+                "runs": []
+              }
+            ],
+            "font_profile": {
+              "fonts": [],
+              "colors": [],
+              "bold_values": [],
+              "italic_values": [],
+              "min_size_pt": null,
+              "max_size_pt": null,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "visual"
+        },
+        {
+          "shape_id": 16,
+          "shape_name": "TextBox 15",
+          "description": "",
+          "shape_path": "16",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 16,
+          "geometry": {
+            "x": 8732520,
+            "y": 1234440,
+            "cx": 2057400,
+            "cy": 365760,
+            "x_in": 9.55,
+            "y_in": 1.35,
+            "w_in": 2.25,
+            "h_in": 0.4,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#E8A93E",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "Main implication",
+            "paragraphs": [
+              {
+                "text": "Main implication",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Main implication",
+                    "style": {
+                      "size_pt": 13.0,
+                      "font": "Aptos",
+                      "bold": "1",
+                      "italic": null,
+                      "color": "#E8A93E"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#E8A93E"
+              ],
+              "bold_values": [
+                "1"
+              ],
+              "italic_values": [],
+              "min_size_pt": 13.0,
+              "max_size_pt": 13.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "callout"
+        },
+        {
+          "shape_id": 17,
+          "shape_name": "TextBox 16",
+          "description": "",
+          "shape_path": "17",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 17,
+          "geometry": {
+            "x": 8732520,
+            "y": 1828800,
+            "cx": 2212848,
+            "cy": 2377440,
+            "x_in": 9.55,
+            "y_in": 2.0,
+            "w_in": 2.42,
+            "h_in": 2.6,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#FFFFFF",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "Expansion revenue masks top-of-funnel drag\nSales cycle variance widened\nPipeline inspection needs tighter gates",
+            "paragraphs": [
+              {
+                "text": "Expansion revenue masks top-of-funnel drag",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Expansion revenue masks top-of-funnel drag",
+                    "style": {
+                      "size_pt": 15.0,
+                      "font": "Aptos",
+                      "bold": null,
+                      "italic": null,
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              },
+              {
+                "text": "Sales cycle variance widened",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Sales cycle variance widened",
+                    "style": {
+                      "size_pt": 15.0,
+                      "font": "Aptos",
+                      "bold": null,
+                      "italic": null,
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              },
+              {
+                "text": "Pipeline inspection needs tighter gates",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Pipeline inspection needs tighter gates",
+                    "style": {
+                      "size_pt": 15.0,
+                      "font": "Aptos",
+                      "bold": null,
+                      "italic": null,
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#FFFFFF"
+              ],
+              "bold_values": [],
+              "italic_values": [],
+              "min_size_pt": 15.0,
+              "max_size_pt": 15.0,
+              "paragraph_count": 3
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "body"
+        },
+        {
+          "shape_id": 18,
+          "shape_name": "TextBox 17",
+          "description": "",
+          "shape_path": "18",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 18,
+          "geometry": {
+            "x": 713232,
+            "y": 6355080,
+            "cx": 3200400,
+            "cy": 201168,
+            "x_in": 0.78,
+            "y_in": 6.95,
+            "w_in": 3.5,
+            "h_in": 0.22,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#8498AE",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "Confidential draft - Strategy team",
+            "paragraphs": [
+              {
+                "text": "Confidential draft - Strategy team",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Confidential draft - Strategy team",
+                    "style": {
+                      "size_pt": 8.0,
+                      "font": "Aptos",
+                      "bold": "0",
+                      "italic": null,
+                      "color": "#8498AE"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#8498AE"
+              ],
+              "bold_values": [
+                "0"
+              ],
+              "italic_values": [],
+              "min_size_pt": 8.0,
+              "max_size_pt": 8.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "footer"
+        }
+      ]
+    },
+    {
+      "slide_number": 2,
+      "slide_path": "ppt/slides/slide2.xml",
+      "shape_count": 16,
+      "text_shape_count": 12,
+      "shapes": [
+        {
+          "shape_id": 2,
+          "shape_name": "Rectangle 1",
+          "description": "",
+          "shape_path": "2",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 2,
+          "geometry": {
+            "x": 0,
+            "y": 0,
+            "cx": 292608,
+            "cy": 6858000,
+            "x_in": 0.0,
+            "y_in": 0.0,
+            "w_in": 0.32,
+            "h_in": 7.5,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#1F60C4",
+            "line": {
+              "width": null
+            }
+          },
+          "has_text": false,
+          "text": {
+            "full_text": "",
+            "paragraphs": [
+              {
+                "text": "",
+                "level": null,
+                "alignment": "ctr",
+                "run_count": 0,
+                "runs": []
+              }
+            ],
+            "font_profile": {
+              "fonts": [],
+              "colors": [],
+              "bold_values": [],
+              "italic_values": [],
+              "min_size_pt": null,
+              "max_size_pt": null,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "visual"
+        },
+        {
+          "shape_id": 3,
+          "shape_name": "TextBox 2",
+          "description": "",
+          "shape_path": "3",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 3,
+          "geometry": {
+            "x": 658368,
+            "y": 475488,
+            "cx": 6949440,
+            "cy": 530352,
+            "x_in": 0.72,
+            "y_in": 0.52,
+            "w_in": 7.6,
+            "h_in": 0.58,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#1A222B",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "Three pressure points define the quarter",
+            "paragraphs": [
+              {
+                "text": "Three pressure points define the quarter",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Three pressure points define the quarter",
+                    "style": {
+                      "size_pt": 30.0,
+                      "font": "Aptos Display",
+                      "bold": "1",
+                      "italic": null,
+                      "color": "#1A222B"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos Display"
+              ],
+              "colors": [
+                "#1A222B"
+              ],
+              "bold_values": [
+                "1"
+              ],
+              "italic_values": [],
+              "min_size_pt": 30.0,
+              "max_size_pt": 30.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "title"
+        },
+        {
+          "shape_id": 4,
+          "shape_name": "TextBox 3",
+          "description": "",
+          "shape_path": "4",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 4,
+          "geometry": {
+            "x": 694944,
+            "y": 1051560,
+            "cx": 6583680,
+            "cy": 384048,
+            "x_in": 0.76,
+            "y_in": 1.15,
+            "w_in": 7.2,
+            "h_in": 0.42,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#61707E",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "The same story appears across acquisition, activation, and expansion.",
+            "paragraphs": [
+              {
+                "text": "The same story appears across acquisition, activation, and expansion.",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "The same story appears across acquisition, activation, and expansion.",
+                    "style": {
+                      "size_pt": 15.0,
+                      "font": "Aptos",
+                      "bold": "0",
+                      "italic": null,
+                      "color": "#61707E"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#61707E"
+              ],
+              "bold_values": [
+                "0"
+              ],
+              "italic_values": [],
+              "min_size_pt": 15.0,
+              "max_size_pt": 15.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "subtitle"
+        },
+        {
+          "shape_id": 5,
+          "shape_name": "Rounded Rectangle 4",
+          "description": "",
+          "shape_path": "5",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 5,
+          "geometry": {
+            "x": 749808,
+            "y": 1828800,
+            "cx": 2788920,
+            "cy": 3520440,
+            "x_in": 0.82,
+            "y_in": 2.0,
+            "w_in": 3.05,
+            "h_in": 3.85,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#FFFFFF",
+            "line": {
+              "width": "12700"
+            }
+          },
+          "has_text": false,
+          "text": {
+            "full_text": "",
+            "paragraphs": [
+              {
+                "text": "",
+                "level": null,
+                "alignment": "ctr",
+                "run_count": 0,
+                "runs": []
+              }
+            ],
+            "font_profile": {
+              "fonts": [],
+              "colors": [],
+              "bold_values": [],
+              "italic_values": [],
+              "min_size_pt": null,
+              "max_size_pt": null,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "visual"
+        },
+        {
+          "shape_id": 6,
+          "shape_name": "TextBox 5",
+          "description": "",
+          "shape_path": "6",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 6,
+          "geometry": {
+            "x": 1005840,
+            "y": 2103120,
+            "cx": 640080,
+            "cy": 320040,
+            "x_in": 1.1,
+            "y_in": 2.3,
+            "w_in": 0.7,
+            "h_in": 0.35,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#1F60C4",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "01",
+            "paragraphs": [
+              {
+                "text": "01",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "01",
+                    "style": {
+                      "size_pt": 13.0,
+                      "font": "Aptos",
+                      "bold": "1",
+                      "italic": null,
+                      "color": "#1F60C4"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#1F60C4"
+              ],
+              "bold_values": [
+                "1"
+              ],
+              "italic_values": [],
+              "min_size_pt": 13.0,
+              "max_size_pt": 13.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "callout"
+        },
+        {
+          "shape_id": 7,
+          "shape_name": "TextBox 6",
+          "description": "",
+          "shape_path": "7",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 7,
+          "geometry": {
+            "x": 1005840,
+            "y": 2578608,
+            "cx": 2011680,
+            "cy": 310896,
+            "x_in": 1.1,
+            "y_in": 2.82,
+            "w_in": 2.2,
+            "h_in": 0.34,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#1A222B",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "Acquisition",
+            "paragraphs": [
+              {
+                "text": "Acquisition",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Acquisition",
+                    "style": {
+                      "size_pt": 21.0,
+                      "font": "Aptos Display",
+                      "bold": "1",
+                      "italic": null,
+                      "color": "#1A222B"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos Display"
+              ],
+              "colors": [
+                "#1A222B"
+              ],
+              "bold_values": [
+                "1"
+              ],
+              "italic_values": [],
+              "min_size_pt": 21.0,
+              "max_size_pt": 21.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "callout"
+        },
+        {
+          "shape_id": 8,
+          "shape_name": "TextBox 7",
+          "description": "",
+          "shape_path": "8",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 8,
+          "geometry": {
+            "x": 1024127,
+            "y": 3246120,
+            "cx": 2148840,
+            "cy": 1417320,
+            "x_in": 1.12,
+            "y_in": 3.55,
+            "w_in": 2.35,
+            "h_in": 1.55,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#1A222B",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "CAC increased 12%\nPaid mix became less efficient\nReferral share declined",
+            "paragraphs": [
+              {
+                "text": "CAC increased 12%",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "CAC increased 12%",
+                    "style": {
+                      "size_pt": 13.0,
+                      "font": "Aptos",
+                      "bold": null,
+                      "italic": null,
+                      "color": "#1A222B"
+                    }
+                  }
+                ]
+              },
+              {
+                "text": "Paid mix became less efficient",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Paid mix became less efficient",
+                    "style": {
+                      "size_pt": 13.0,
+                      "font": "Aptos",
+                      "bold": null,
+                      "italic": null,
+                      "color": "#1A222B"
+                    }
+                  }
+                ]
+              },
+              {
+                "text": "Referral share declined",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Referral share declined",
+                    "style": {
+                      "size_pt": 13.0,
+                      "font": "Aptos",
+                      "bold": null,
+                      "italic": null,
+                      "color": "#1A222B"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#1A222B"
+              ],
+              "bold_values": [],
+              "italic_values": [],
+              "min_size_pt": 13.0,
+              "max_size_pt": 13.0,
+              "paragraph_count": 3
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "body"
+        },
+        {
+          "shape_id": 9,
+          "shape_name": "Rounded Rectangle 8",
+          "description": "",
+          "shape_path": "9",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 9,
+          "geometry": {
+            "x": 4160520,
+            "y": 1828800,
+            "cx": 2788920,
+            "cy": 3520440,
+            "x_in": 4.55,
+            "y_in": 2.0,
+            "w_in": 3.05,
+            "h_in": 3.85,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#FFFFFF",
+            "line": {
+              "width": "12700"
+            }
+          },
+          "has_text": false,
+          "text": {
+            "full_text": "",
+            "paragraphs": [
+              {
+                "text": "",
+                "level": null,
+                "alignment": "ctr",
+                "run_count": 0,
+                "runs": []
+              }
+            ],
+            "font_profile": {
+              "fonts": [],
+              "colors": [],
+              "bold_values": [],
+              "italic_values": [],
+              "min_size_pt": null,
+              "max_size_pt": null,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "visual"
+        },
+        {
+          "shape_id": 10,
+          "shape_name": "TextBox 9",
+          "description": "",
+          "shape_path": "10",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 10,
+          "geometry": {
+            "x": 4416552,
+            "y": 2103120,
+            "cx": 640080,
+            "cy": 320040,
+            "x_in": 4.83,
+            "y_in": 2.3,
+            "w_in": 0.7,
+            "h_in": 0.35,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#1F60C4",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "02",
+            "paragraphs": [
+              {
+                "text": "02",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "02",
+                    "style": {
+                      "size_pt": 13.0,
+                      "font": "Aptos",
+                      "bold": "1",
+                      "italic": null,
+                      "color": "#1F60C4"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#1F60C4"
+              ],
+              "bold_values": [
+                "1"
+              ],
+              "italic_values": [],
+              "min_size_pt": 13.0,
+              "max_size_pt": 13.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "callout"
+        },
+        {
+          "shape_id": 11,
+          "shape_name": "TextBox 10",
+          "description": "",
+          "shape_path": "11",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 11,
+          "geometry": {
+            "x": 4416552,
+            "y": 2578608,
+            "cx": 2011680,
+            "cy": 310896,
+            "x_in": 4.83,
+            "y_in": 2.82,
+            "w_in": 2.2,
+            "h_in": 0.34,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#1A222B",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "Activation",
+            "paragraphs": [
+              {
+                "text": "Activation",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Activation",
+                    "style": {
+                      "size_pt": 21.0,
+                      "font": "Aptos Display",
+                      "bold": "1",
+                      "italic": null,
+                      "color": "#1A222B"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos Display"
+              ],
+              "colors": [
+                "#1A222B"
+              ],
+              "bold_values": [
+                "1"
+              ],
+              "italic_values": [],
+              "min_size_pt": 21.0,
+              "max_size_pt": 21.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "callout"
+        },
+        {
+          "shape_id": 12,
+          "shape_name": "TextBox 11",
+          "description": "",
+          "shape_path": "12",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 12,
+          "geometry": {
+            "x": 4434840,
+            "y": 3246120,
+            "cx": 2148840,
+            "cy": 1417320,
+            "x_in": 4.85,
+            "y_in": 3.55,
+            "w_in": 2.35,
+            "h_in": 1.55,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#1A222B",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "Onboarding completion stalled\nTime-to-value rose\nTraining content underused",
+            "paragraphs": [
+              {
+                "text": "Onboarding completion stalled",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Onboarding completion stalled",
+                    "style": {
+                      "size_pt": 13.0,
+                      "font": "Aptos",
+                      "bold": null,
+                      "italic": null,
+                      "color": "#1A222B"
+                    }
+                  }
+                ]
+              },
+              {
+                "text": "Time-to-value rose",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Time-to-value rose",
+                    "style": {
+                      "size_pt": 13.0,
+                      "font": "Aptos",
+                      "bold": null,
+                      "italic": null,
+                      "color": "#1A222B"
+                    }
+                  }
+                ]
+              },
+              {
+                "text": "Training content underused",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Training content underused",
+                    "style": {
+                      "size_pt": 13.0,
+                      "font": "Aptos",
+                      "bold": null,
+                      "italic": null,
+                      "color": "#1A222B"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#1A222B"
+              ],
+              "bold_values": [],
+              "italic_values": [],
+              "min_size_pt": 13.0,
+              "max_size_pt": 13.0,
+              "paragraph_count": 3
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "body"
+        },
+        {
+          "shape_id": 13,
+          "shape_name": "Rounded Rectangle 12",
+          "description": "",
+          "shape_path": "13",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 13,
+          "geometry": {
+            "x": 7571231,
+            "y": 1828800,
+            "cx": 2788920,
+            "cy": 3520440,
+            "x_in": 8.28,
+            "y_in": 2.0,
+            "w_in": 3.05,
+            "h_in": 3.85,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#FFFFFF",
+            "line": {
+              "width": "12700"
+            }
+          },
+          "has_text": false,
+          "text": {
+            "full_text": "",
+            "paragraphs": [
+              {
+                "text": "",
+                "level": null,
+                "alignment": "ctr",
+                "run_count": 0,
+                "runs": []
+              }
+            ],
+            "font_profile": {
+              "fonts": [],
+              "colors": [],
+              "bold_values": [],
+              "italic_values": [],
+              "min_size_pt": null,
+              "max_size_pt": null,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "visual"
+        },
+        {
+          "shape_id": 14,
+          "shape_name": "TextBox 13",
+          "description": "",
+          "shape_path": "14",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 14,
+          "geometry": {
+            "x": 7827263,
+            "y": 2103120,
+            "cx": 640080,
+            "cy": 320040,
+            "x_in": 8.56,
+            "y_in": 2.3,
+            "w_in": 0.7,
+            "h_in": 0.35,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#1F60C4",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "03",
+            "paragraphs": [
+              {
+                "text": "03",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "03",
+                    "style": {
+                      "size_pt": 13.0,
+                      "font": "Aptos",
+                      "bold": "1",
+                      "italic": null,
+                      "color": "#1F60C4"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#1F60C4"
+              ],
+              "bold_values": [
+                "1"
+              ],
+              "italic_values": [],
+              "min_size_pt": 13.0,
+              "max_size_pt": 13.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "callout"
+        },
+        {
+          "shape_id": 15,
+          "shape_name": "TextBox 14",
+          "description": "",
+          "shape_path": "15",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 15,
+          "geometry": {
+            "x": 7827263,
+            "y": 2578608,
+            "cx": 2011680,
+            "cy": 310896,
+            "x_in": 8.56,
+            "y_in": 2.82,
+            "w_in": 2.2,
+            "h_in": 0.34,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#1A222B",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "Expansion",
+            "paragraphs": [
+              {
+                "text": "Expansion",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Expansion",
+                    "style": {
+                      "size_pt": 21.0,
+                      "font": "Aptos Display",
+                      "bold": "1",
+                      "italic": null,
+                      "color": "#1A222B"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos Display"
+              ],
+              "colors": [
+                "#1A222B"
+              ],
+              "bold_values": [
+                "1"
+              ],
+              "italic_values": [],
+              "min_size_pt": 21.0,
+              "max_size_pt": 21.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "callout"
+        },
+        {
+          "shape_id": 16,
+          "shape_name": "TextBox 15",
+          "description": "",
+          "shape_path": "16",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 16,
+          "geometry": {
+            "x": 7845552,
+            "y": 3246120,
+            "cx": 2148840,
+            "cy": 1417320,
+            "x_in": 8.58,
+            "y_in": 3.55,
+            "w_in": 2.35,
+            "h_in": 1.55,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#1A222B",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "Cross-sell rose 9%\nRenewal risk concentrated\nEnterprise retained momentum",
+            "paragraphs": [
+              {
+                "text": "Cross-sell rose 9%",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Cross-sell rose 9%",
+                    "style": {
+                      "size_pt": 13.0,
+                      "font": "Aptos",
+                      "bold": null,
+                      "italic": null,
+                      "color": "#1A222B"
+                    }
+                  }
+                ]
+              },
+              {
+                "text": "Renewal risk concentrated",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Renewal risk concentrated",
+                    "style": {
+                      "size_pt": 13.0,
+                      "font": "Aptos",
+                      "bold": null,
+                      "italic": null,
+                      "color": "#1A222B"
+                    }
+                  }
+                ]
+              },
+              {
+                "text": "Enterprise retained momentum",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Enterprise retained momentum",
+                    "style": {
+                      "size_pt": 13.0,
+                      "font": "Aptos",
+                      "bold": null,
+                      "italic": null,
+                      "color": "#1A222B"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#1A222B"
+              ],
+              "bold_values": [],
+              "italic_values": [],
+              "min_size_pt": 13.0,
+              "max_size_pt": 13.0,
+              "paragraph_count": 3
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "body"
+        },
+        {
+          "shape_id": 17,
+          "shape_name": "TextBox 16",
+          "description": "",
+          "shape_path": "17",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 17,
+          "geometry": {
+            "x": 713232,
+            "y": 6309360,
+            "cx": 4023360,
+            "cy": 228600,
+            "x_in": 0.78,
+            "y_in": 6.9,
+            "w_in": 4.4,
+            "h_in": 0.25,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#61707E",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "Source: internal CRM, product analytics, finance model",
+            "paragraphs": [
+              {
+                "text": "Source: internal CRM, product analytics, finance model",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Source: internal CRM, product analytics, finance model",
+                    "style": {
+                      "size_pt": 8.0,
+                      "font": "Aptos",
+                      "bold": "0",
+                      "italic": null,
+                      "color": "#61707E"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#61707E"
+              ],
+              "bold_values": [
+                "0"
+              ],
+              "italic_values": [],
+              "min_size_pt": 8.0,
+              "max_size_pt": 8.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "footer"
+        }
+      ]
+    },
+    {
+      "slide_number": 3,
+      "slide_path": "ppt/slides/slide3.xml",
+      "shape_count": 19,
+      "text_shape_count": 12,
+      "shapes": [
+        {
+          "shape_id": 2,
+          "shape_name": "TextBox 1",
+          "description": "",
+          "shape_path": "2",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 2,
+          "geometry": {
+            "x": 640080,
+            "y": 438912,
+            "cx": 7132320,
+            "cy": 548640,
+            "x_in": 0.7,
+            "y_in": 0.48,
+            "w_in": 7.8,
+            "h_in": 0.6,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#1A222B",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "Segment momentum diverged sharply",
+            "paragraphs": [
+              {
+                "text": "Segment momentum diverged sharply",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Segment momentum diverged sharply",
+                    "style": {
+                      "size_pt": 31.0,
+                      "font": "Aptos Display",
+                      "bold": "1",
+                      "italic": null,
+                      "color": "#1A222B"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos Display"
+              ],
+              "colors": [
+                "#1A222B"
+              ],
+              "bold_values": [
+                "1"
+              ],
+              "italic_values": [],
+              "min_size_pt": 31.0,
+              "max_size_pt": 31.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "title"
+        },
+        {
+          "shape_id": 3,
+          "shape_name": "TextBox 2",
+          "description": "",
+          "shape_path": "3",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 3,
+          "geometry": {
+            "x": 667512,
+            "y": 1005840,
+            "cx": 6126480,
+            "cy": 365760,
+            "x_in": 0.73,
+            "y_in": 1.1,
+            "w_in": 6.7,
+            "h_in": 0.4,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#61707E",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "Enterprise accounts offset SMB contraction, creating a cleaner but narrower growth base.",
+            "paragraphs": [
+              {
+                "text": "Enterprise accounts offset SMB contraction, creating a cleaner but narrower growth base.",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Enterprise accounts offset SMB contraction, creating a cleaner but narrower growth base.",
+                    "style": {
+                      "size_pt": 15.0,
+                      "font": "Aptos",
+                      "bold": "0",
+                      "italic": null,
+                      "color": "#61707E"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#61707E"
+              ],
+              "bold_values": [
+                "0"
+              ],
+              "italic_values": [],
+              "min_size_pt": 15.0,
+              "max_size_pt": 15.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "body"
+        },
+        {
+          "shape_id": 4,
+          "shape_name": "Rounded Rectangle 3",
+          "description": "",
+          "shape_path": "4",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 4,
+          "geometry": {
+            "x": 749808,
+            "y": 1847088,
+            "cx": 2834640,
+            "cy": 3429000,
+            "x_in": 0.82,
+            "y_in": 2.02,
+            "w_in": 3.1,
+            "h_in": 3.75,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#EEF2F6",
+            "line": {
+              "width": "12700"
+            }
+          },
+          "has_text": false,
+          "text": {
+            "full_text": "",
+            "paragraphs": [
+              {
+                "text": "",
+                "level": null,
+                "alignment": "ctr",
+                "run_count": 0,
+                "runs": []
+              }
+            ],
+            "font_profile": {
+              "fonts": [],
+              "colors": [],
+              "bold_values": [],
+              "italic_values": [],
+              "min_size_pt": null,
+              "max_size_pt": null,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "visual"
+        },
+        {
+          "shape_id": 5,
+          "shape_name": "TextBox 4",
+          "description": "",
+          "shape_path": "5",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 5,
+          "geometry": {
+            "x": 1024128,
+            "y": 2157984,
+            "cx": 2194560,
+            "cy": 320040,
+            "x_in": 1.12,
+            "y_in": 2.36,
+            "w_in": 2.4,
+            "h_in": 0.35,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#1A222B",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "Readout",
+            "paragraphs": [
+              {
+                "text": "Readout",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Readout",
+                    "style": {
+                      "size_pt": 18.0,
+                      "font": "Aptos Display",
+                      "bold": "1",
+                      "italic": null,
+                      "color": "#1A222B"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos Display"
+              ],
+              "colors": [
+                "#1A222B"
+              ],
+              "bold_values": [
+                "1"
+              ],
+              "italic_values": [],
+              "min_size_pt": 18.0,
+              "max_size_pt": 18.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "subtitle"
+        },
+        {
+          "shape_id": 6,
+          "shape_name": "TextBox 5",
+          "description": "",
+          "shape_path": "6",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 6,
+          "geometry": {
+            "x": 1024128,
+            "y": 2743200,
+            "cx": 2103120,
+            "cy": 1737360,
+            "x_in": 1.12,
+            "y_in": 3.0,
+            "w_in": 2.3,
+            "h_in": 1.9,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#1A222B",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "Enterprise adoption widened\nSMB churn stayed elevated\nPartner channel became volatile",
+            "paragraphs": [
+              {
+                "text": "Enterprise adoption widened",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Enterprise adoption widened",
+                    "style": {
+                      "size_pt": 14.0,
+                      "font": "Aptos",
+                      "bold": null,
+                      "italic": null,
+                      "color": "#1A222B"
+                    }
+                  }
+                ]
+              },
+              {
+                "text": "SMB churn stayed elevated",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "SMB churn stayed elevated",
+                    "style": {
+                      "size_pt": 14.0,
+                      "font": "Aptos",
+                      "bold": null,
+                      "italic": null,
+                      "color": "#1A222B"
+                    }
+                  }
+                ]
+              },
+              {
+                "text": "Partner channel became volatile",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Partner channel became volatile",
+                    "style": {
+                      "size_pt": 14.0,
+                      "font": "Aptos",
+                      "bold": null,
+                      "italic": null,
+                      "color": "#1A222B"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#1A222B"
+              ],
+              "bold_values": [],
+              "italic_values": [],
+              "min_size_pt": 14.0,
+              "max_size_pt": 14.0,
+              "paragraph_count": 3
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "body"
+        },
+        {
+          "shape_id": 7,
+          "shape_name": "TextBox 6",
+          "description": "",
+          "shape_path": "7",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 7,
+          "geometry": {
+            "x": 4160520,
+            "y": 1984248,
+            "cx": 1234440,
+            "cy": 256032,
+            "x_in": 4.55,
+            "y_in": 2.17,
+            "w_in": 1.35,
+            "h_in": 0.28,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#61707E",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "Enterprise",
+            "paragraphs": [
+              {
+                "text": "Enterprise",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Enterprise",
+                    "style": {
+                      "size_pt": 12.0,
+                      "font": "Aptos",
+                      "bold": "0",
+                      "italic": null,
+                      "color": "#61707E"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#61707E"
+              ],
+              "bold_values": [
+                "0"
+              ],
+              "italic_values": [],
+              "min_size_pt": 12.0,
+              "max_size_pt": 12.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "label"
+        },
+        {
+          "shape_id": 8,
+          "shape_name": "Rounded Rectangle 7",
+          "description": "",
+          "shape_path": "8",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 8,
+          "geometry": {
+            "x": 5532120,
+            "y": 2011680,
+            "cx": 3794760,
+            "cy": 292608,
+            "x_in": 6.05,
+            "y_in": 2.2,
+            "w_in": 4.15,
+            "h_in": 0.32,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#E6EAEE",
+            "line": {
+              "width": null
+            }
+          },
+          "has_text": false,
+          "text": {
+            "full_text": "",
+            "paragraphs": [
+              {
+                "text": "",
+                "level": null,
+                "alignment": "ctr",
+                "run_count": 0,
+                "runs": []
+              }
+            ],
+            "font_profile": {
+              "fonts": [],
+              "colors": [],
+              "bold_values": [],
+              "italic_values": [],
+              "min_size_pt": null,
+              "max_size_pt": null,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "visual"
+        },
+        {
+          "shape_id": 9,
+          "shape_name": "Rounded Rectangle 8",
+          "description": "",
+          "shape_path": "9",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 9,
+          "geometry": {
+            "x": 5532120,
+            "y": 2011680,
+            "cx": 3291840,
+            "cy": 292608,
+            "x_in": 6.05,
+            "y_in": 2.2,
+            "w_in": 3.6,
+            "h_in": 0.32,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#119E92",
+            "line": {
+              "width": null
+            }
+          },
+          "has_text": false,
+          "text": {
+            "full_text": "",
+            "paragraphs": [
+              {
+                "text": "",
+                "level": null,
+                "alignment": "ctr",
+                "run_count": 0,
+                "runs": []
+              }
+            ],
+            "font_profile": {
+              "fonts": [],
+              "colors": [],
+              "bold_values": [],
+              "italic_values": [],
+              "min_size_pt": null,
+              "max_size_pt": null,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "visual"
+        },
+        {
+          "shape_id": 10,
+          "shape_name": "TextBox 9",
+          "description": "",
+          "shape_path": "10",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 10,
+          "geometry": {
+            "x": 9482328,
+            "y": 1984248,
+            "cx": 731520,
+            "cy": 274320,
+            "x_in": 10.37,
+            "y_in": 2.17,
+            "w_in": 0.8,
+            "h_in": 0.3,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#1A222B",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "+32%",
+            "paragraphs": [
+              {
+                "text": "+32%",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "+32%",
+                    "style": {
+                      "size_pt": 13.0,
+                      "font": "Aptos",
+                      "bold": "1",
+                      "italic": null,
+                      "color": "#1A222B"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#1A222B"
+              ],
+              "bold_values": [
+                "1"
+              ],
+              "italic_values": [],
+              "min_size_pt": 13.0,
+              "max_size_pt": 13.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "callout"
+        },
+        {
+          "shape_id": 11,
+          "shape_name": "TextBox 10",
+          "description": "",
+          "shape_path": "11",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 11,
+          "geometry": {
+            "x": 4160520,
+            "y": 2898648,
+            "cx": 1234440,
+            "cy": 256032,
+            "x_in": 4.55,
+            "y_in": 3.17,
+            "w_in": 1.35,
+            "h_in": 0.28,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#61707E",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "Mid-market",
+            "paragraphs": [
+              {
+                "text": "Mid-market",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Mid-market",
+                    "style": {
+                      "size_pt": 12.0,
+                      "font": "Aptos",
+                      "bold": "0",
+                      "italic": null,
+                      "color": "#61707E"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#61707E"
+              ],
+              "bold_values": [
+                "0"
+              ],
+              "italic_values": [],
+              "min_size_pt": 12.0,
+              "max_size_pt": 12.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "label"
+        },
+        {
+          "shape_id": 12,
+          "shape_name": "Rounded Rectangle 11",
+          "description": "",
+          "shape_path": "12",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 12,
+          "geometry": {
+            "x": 5532120,
+            "y": 2926080,
+            "cx": 3794760,
+            "cy": 292608,
+            "x_in": 6.05,
+            "y_in": 3.2,
+            "w_in": 4.15,
+            "h_in": 0.32,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#E6EAEE",
+            "line": {
+              "width": null
+            }
+          },
+          "has_text": false,
+          "text": {
+            "full_text": "",
+            "paragraphs": [
+              {
+                "text": "",
+                "level": null,
+                "alignment": "ctr",
+                "run_count": 0,
+                "runs": []
+              }
+            ],
+            "font_profile": {
+              "fonts": [],
+              "colors": [],
+              "bold_values": [],
+              "italic_values": [],
+              "min_size_pt": null,
+              "max_size_pt": null,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "visual"
+        },
+        {
+          "shape_id": 13,
+          "shape_name": "Rounded Rectangle 12",
+          "description": "",
+          "shape_path": "13",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 13,
+          "geometry": {
+            "x": 5532120,
+            "y": 2926080,
+            "cx": 2103120,
+            "cy": 292608,
+            "x_in": 6.05,
+            "y_in": 3.2,
+            "w_in": 2.3,
+            "h_in": 0.32,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#1F60C4",
+            "line": {
+              "width": null
+            }
+          },
+          "has_text": false,
+          "text": {
+            "full_text": "",
+            "paragraphs": [
+              {
+                "text": "",
+                "level": null,
+                "alignment": "ctr",
+                "run_count": 0,
+                "runs": []
+              }
+            ],
+            "font_profile": {
+              "fonts": [],
+              "colors": [],
+              "bold_values": [],
+              "italic_values": [],
+              "min_size_pt": null,
+              "max_size_pt": null,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "visual"
+        },
+        {
+          "shape_id": 14,
+          "shape_name": "TextBox 13",
+          "description": "",
+          "shape_path": "14",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 14,
+          "geometry": {
+            "x": 9482328,
+            "y": 2898648,
+            "cx": 731520,
+            "cy": 274320,
+            "x_in": 10.37,
+            "y_in": 3.17,
+            "w_in": 0.8,
+            "h_in": 0.3,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#1A222B",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "+11%",
+            "paragraphs": [
+              {
+                "text": "+11%",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "+11%",
+                    "style": {
+                      "size_pt": 13.0,
+                      "font": "Aptos",
+                      "bold": "1",
+                      "italic": null,
+                      "color": "#1A222B"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#1A222B"
+              ],
+              "bold_values": [
+                "1"
+              ],
+              "italic_values": [],
+              "min_size_pt": 13.0,
+              "max_size_pt": 13.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "callout"
+        },
+        {
+          "shape_id": 15,
+          "shape_name": "TextBox 14",
+          "description": "",
+          "shape_path": "15",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 15,
+          "geometry": {
+            "x": 4160520,
+            "y": 3813048,
+            "cx": 1234440,
+            "cy": 256032,
+            "x_in": 4.55,
+            "y_in": 4.17,
+            "w_in": 1.35,
+            "h_in": 0.28,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#61707E",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "SMB",
+            "paragraphs": [
+              {
+                "text": "SMB",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "SMB",
+                    "style": {
+                      "size_pt": 12.0,
+                      "font": "Aptos",
+                      "bold": "0",
+                      "italic": null,
+                      "color": "#61707E"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#61707E"
+              ],
+              "bold_values": [
+                "0"
+              ],
+              "italic_values": [],
+              "min_size_pt": 12.0,
+              "max_size_pt": 12.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "label"
+        },
+        {
+          "shape_id": 16,
+          "shape_name": "Rounded Rectangle 15",
+          "description": "",
+          "shape_path": "16",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 16,
+          "geometry": {
+            "x": 5532120,
+            "y": 3840480,
+            "cx": 3794760,
+            "cy": 292608,
+            "x_in": 6.05,
+            "y_in": 4.2,
+            "w_in": 4.15,
+            "h_in": 0.32,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#E6EAEE",
+            "line": {
+              "width": null
+            }
+          },
+          "has_text": false,
+          "text": {
+            "full_text": "",
+            "paragraphs": [
+              {
+                "text": "",
+                "level": null,
+                "alignment": "ctr",
+                "run_count": 0,
+                "runs": []
+              }
+            ],
+            "font_profile": {
+              "fonts": [],
+              "colors": [],
+              "bold_values": [],
+              "italic_values": [],
+              "min_size_pt": null,
+              "max_size_pt": null,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "visual"
+        },
+        {
+          "shape_id": 17,
+          "shape_name": "Rounded Rectangle 16",
+          "description": "",
+          "shape_path": "17",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 17,
+          "geometry": {
+            "x": 5532120,
+            "y": 3840480,
+            "cx": 1051560,
+            "cy": 292608,
+            "x_in": 6.05,
+            "y_in": 4.2,
+            "w_in": 1.15,
+            "h_in": 0.32,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#E8A93E",
+            "line": {
+              "width": null
+            }
+          },
+          "has_text": false,
+          "text": {
+            "full_text": "",
+            "paragraphs": [
+              {
+                "text": "",
+                "level": null,
+                "alignment": "ctr",
+                "run_count": 0,
+                "runs": []
+              }
+            ],
+            "font_profile": {
+              "fonts": [],
+              "colors": [],
+              "bold_values": [],
+              "italic_values": [],
+              "min_size_pt": null,
+              "max_size_pt": null,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "visual"
+        },
+        {
+          "shape_id": 18,
+          "shape_name": "TextBox 17",
+          "description": "",
+          "shape_path": "18",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 18,
+          "geometry": {
+            "x": 9482328,
+            "y": 3813048,
+            "cx": 731520,
+            "cy": 274320,
+            "x_in": 10.37,
+            "y_in": 4.17,
+            "w_in": 0.8,
+            "h_in": 0.3,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#1A222B",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "-7%",
+            "paragraphs": [
+              {
+                "text": "-7%",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "-7%",
+                    "style": {
+                      "size_pt": 13.0,
+                      "font": "Aptos",
+                      "bold": "1",
+                      "italic": null,
+                      "color": "#1A222B"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#1A222B"
+              ],
+              "bold_values": [
+                "1"
+              ],
+              "italic_values": [],
+              "min_size_pt": 13.0,
+              "max_size_pt": 13.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "callout"
+        },
+        {
+          "shape_id": 19,
+          "shape_name": "TextBox 18",
+          "description": "",
+          "shape_path": "19",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 19,
+          "geometry": {
+            "x": 4160520,
+            "y": 5074920,
+            "cx": 5486400,
+            "cy": 402336,
+            "x_in": 4.55,
+            "y_in": 5.55,
+            "w_in": 6.0,
+            "h_in": 0.44,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#61707E",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "Visual hierarchy: chart first, diagnostic note second, action footer last.",
+            "paragraphs": [
+              {
+                "text": "Visual hierarchy: chart first, diagnostic note second, action footer last.",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Visual hierarchy: chart first, diagnostic note second, action footer last.",
+                    "style": {
+                      "size_pt": 13.0,
+                      "font": "Aptos",
+                      "bold": "0",
+                      "italic": null,
+                      "color": "#61707E"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#61707E"
+              ],
+              "bold_values": [
+                "0"
+              ],
+              "italic_values": [],
+              "min_size_pt": 13.0,
+              "max_size_pt": 13.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "callout"
+        },
+        {
+          "shape_id": 20,
+          "shape_name": "TextBox 19",
+          "description": "",
+          "shape_path": "20",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 20,
+          "geometry": {
+            "x": 658368,
+            "y": 6327648,
+            "cx": 2651760,
+            "cy": 201168,
+            "x_in": 0.72,
+            "y_in": 6.92,
+            "w_in": 2.9,
+            "h_in": 0.22,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#61707E",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "Editable bars built from PowerPoint shapes",
+            "paragraphs": [
+              {
+                "text": "Editable bars built from PowerPoint shapes",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Editable bars built from PowerPoint shapes",
+                    "style": {
+                      "size_pt": 8.0,
+                      "font": "Aptos",
+                      "bold": "0",
+                      "italic": null,
+                      "color": "#61707E"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#61707E"
+              ],
+              "bold_values": [
+                "0"
+              ],
+              "italic_values": [],
+              "min_size_pt": 8.0,
+              "max_size_pt": 8.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "footer"
+        }
+      ]
+    },
+    {
+      "slide_number": 4,
+      "slide_path": "ppt/slides/slide4.xml",
+      "shape_count": 15,
+      "text_shape_count": 9,
+      "shapes": [
+        {
+          "shape_id": 2,
+          "shape_name": "TextBox 1",
+          "description": "",
+          "shape_path": "2",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 2,
+          "geometry": {
+            "x": 658368,
+            "y": 502920,
+            "cx": 8046720,
+            "cy": 566928,
+            "x_in": 0.72,
+            "y_in": 0.55,
+            "w_in": 8.8,
+            "h_in": 0.62,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#FFFFFF",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "Recommended next moves",
+            "paragraphs": [
+              {
+                "text": "Recommended next moves",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Recommended next moves",
+                    "style": {
+                      "size_pt": 34.0,
+                      "font": "Aptos Display",
+                      "bold": "1",
+                      "italic": null,
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos Display"
+              ],
+              "colors": [
+                "#FFFFFF"
+              ],
+              "bold_values": [
+                "1"
+              ],
+              "italic_values": [],
+              "min_size_pt": 34.0,
+              "max_size_pt": 34.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "title"
+        },
+        {
+          "shape_id": 3,
+          "shape_name": "TextBox 2",
+          "description": "",
+          "shape_path": "3",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 3,
+          "geometry": {
+            "x": 694944,
+            "y": 1115568,
+            "cx": 6583680,
+            "cy": 365760,
+            "x_in": 0.76,
+            "y_in": 1.22,
+            "w_in": 7.2,
+            "h_in": 0.4,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#C8D1D8",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "Protect enterprise momentum while rebuilding acquisition discipline.",
+            "paragraphs": [
+              {
+                "text": "Protect enterprise momentum while rebuilding acquisition discipline.",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Protect enterprise momentum while rebuilding acquisition discipline.",
+                    "style": {
+                      "size_pt": 16.0,
+                      "font": "Aptos",
+                      "bold": "0",
+                      "italic": null,
+                      "color": "#C8D1D8"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#C8D1D8"
+              ],
+              "bold_values": [
+                "0"
+              ],
+              "italic_values": [],
+              "min_size_pt": 16.0,
+              "max_size_pt": 16.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "subtitle"
+        },
+        {
+          "shape_id": 4,
+          "shape_name": "Rounded Rectangle 3",
+          "description": "",
+          "shape_path": "4",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 4,
+          "geometry": {
+            "x": 777240,
+            "y": 2084831,
+            "cx": 2907792,
+            "cy": 2971800,
+            "x_in": 0.85,
+            "y_in": 2.28,
+            "w_in": 3.18,
+            "h_in": 3.25,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#2A333E",
+            "line": {
+              "width": "12700"
+            }
+          },
+          "has_text": false,
+          "text": {
+            "full_text": "",
+            "paragraphs": [
+              {
+                "text": "",
+                "level": null,
+                "alignment": "ctr",
+                "run_count": 0,
+                "runs": []
+              }
+            ],
+            "font_profile": {
+              "fonts": [],
+              "colors": [],
+              "bold_values": [],
+              "italic_values": [],
+              "min_size_pt": null,
+              "max_size_pt": null,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "visual"
+        },
+        {
+          "shape_id": 5,
+          "shape_name": "Rectangle 4",
+          "description": "",
+          "shape_path": "5",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 5,
+          "geometry": {
+            "x": 777240,
+            "y": 2084831,
+            "cx": 2907792,
+            "cy": 137160,
+            "x_in": 0.85,
+            "y_in": 2.28,
+            "w_in": 3.18,
+            "h_in": 0.15,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#1F60C4",
+            "line": {
+              "width": null
+            }
+          },
+          "has_text": false,
+          "text": {
+            "full_text": "",
+            "paragraphs": [
+              {
+                "text": "",
+                "level": null,
+                "alignment": "ctr",
+                "run_count": 0,
+                "runs": []
+              }
+            ],
+            "font_profile": {
+              "fonts": [],
+              "colors": [],
+              "bold_values": [],
+              "italic_values": [],
+              "min_size_pt": null,
+              "max_size_pt": null,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "visual"
+        },
+        {
+          "shape_id": 6,
+          "shape_name": "TextBox 5",
+          "description": "",
+          "shape_path": "6",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 6,
+          "geometry": {
+            "x": 1033271,
+            "y": 2487168,
+            "cx": 1371600,
+            "cy": 256032,
+            "x_in": 1.13,
+            "y_in": 2.72,
+            "w_in": 1.5,
+            "h_in": 0.28,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#1F60C4",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "Decision",
+            "paragraphs": [
+              {
+                "text": "Decision",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Decision",
+                    "style": {
+                      "size_pt": 12.0,
+                      "font": "Aptos",
+                      "bold": "1",
+                      "italic": null,
+                      "color": "#1F60C4"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#1F60C4"
+              ],
+              "bold_values": [
+                "1"
+              ],
+              "italic_values": [],
+              "min_size_pt": 12.0,
+              "max_size_pt": 12.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "label"
+        },
+        {
+          "shape_id": 7,
+          "shape_name": "TextBox 6",
+          "description": "",
+          "shape_path": "7",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 7,
+          "geometry": {
+            "x": 1033271,
+            "y": 3035808,
+            "cx": 2194560,
+            "cy": 1143000,
+            "x_in": 1.13,
+            "y_in": 3.32,
+            "w_in": 2.4,
+            "h_in": 1.25,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#FFFFFF",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "Shift budget toward partner-qualified enterprise accounts",
+            "paragraphs": [
+              {
+                "text": "Shift budget toward partner-qualified enterprise accounts",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Shift budget toward partner-qualified enterprise accounts",
+                    "style": {
+                      "size_pt": 20.0,
+                      "font": "Aptos Display",
+                      "bold": "1",
+                      "italic": null,
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos Display"
+              ],
+              "colors": [
+                "#FFFFFF"
+              ],
+              "bold_values": [
+                "1"
+              ],
+              "italic_values": [],
+              "min_size_pt": 20.0,
+              "max_size_pt": 20.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "callout"
+        },
+        {
+          "shape_id": 8,
+          "shape_name": "Rounded Rectangle 7",
+          "description": "",
+          "shape_path": "8",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 8,
+          "geometry": {
+            "x": 4251960,
+            "y": 2084831,
+            "cx": 2907792,
+            "cy": 2971800,
+            "x_in": 4.65,
+            "y_in": 2.28,
+            "w_in": 3.18,
+            "h_in": 3.25,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#2A333E",
+            "line": {
+              "width": "12700"
+            }
+          },
+          "has_text": false,
+          "text": {
+            "full_text": "",
+            "paragraphs": [
+              {
+                "text": "",
+                "level": null,
+                "alignment": "ctr",
+                "run_count": 0,
+                "runs": []
+              }
+            ],
+            "font_profile": {
+              "fonts": [],
+              "colors": [],
+              "bold_values": [],
+              "italic_values": [],
+              "min_size_pt": null,
+              "max_size_pt": null,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "visual"
+        },
+        {
+          "shape_id": 9,
+          "shape_name": "Rectangle 8",
+          "description": "",
+          "shape_path": "9",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 9,
+          "geometry": {
+            "x": 4251960,
+            "y": 2084831,
+            "cx": 2907792,
+            "cy": 137160,
+            "x_in": 4.65,
+            "y_in": 2.28,
+            "w_in": 3.18,
+            "h_in": 0.15,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#E8A93E",
+            "line": {
+              "width": null
+            }
+          },
+          "has_text": false,
+          "text": {
+            "full_text": "",
+            "paragraphs": [
+              {
+                "text": "",
+                "level": null,
+                "alignment": "ctr",
+                "run_count": 0,
+                "runs": []
+              }
+            ],
+            "font_profile": {
+              "fonts": [],
+              "colors": [],
+              "bold_values": [],
+              "italic_values": [],
+              "min_size_pt": null,
+              "max_size_pt": null,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "visual"
+        },
+        {
+          "shape_id": 10,
+          "shape_name": "TextBox 9",
+          "description": "",
+          "shape_path": "10",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 10,
+          "geometry": {
+            "x": 4507992,
+            "y": 2487168,
+            "cx": 1371600,
+            "cy": 256032,
+            "x_in": 4.93,
+            "y_in": 2.72,
+            "w_in": 1.5,
+            "h_in": 0.28,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#E8A93E",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "Risk",
+            "paragraphs": [
+              {
+                "text": "Risk",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Risk",
+                    "style": {
+                      "size_pt": 12.0,
+                      "font": "Aptos",
+                      "bold": "1",
+                      "italic": null,
+                      "color": "#E8A93E"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#E8A93E"
+              ],
+              "bold_values": [
+                "1"
+              ],
+              "italic_values": [],
+              "min_size_pt": 12.0,
+              "max_size_pt": 12.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "label"
+        },
+        {
+          "shape_id": 11,
+          "shape_name": "TextBox 10",
+          "description": "",
+          "shape_path": "11",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 11,
+          "geometry": {
+            "x": 4507992,
+            "y": 3035808,
+            "cx": 2194560,
+            "cy": 1143000,
+            "x_in": 4.93,
+            "y_in": 3.32,
+            "w_in": 2.4,
+            "h_in": 1.25,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#FFFFFF",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "SMB churn will obscure the benefit unless tracked separately",
+            "paragraphs": [
+              {
+                "text": "SMB churn will obscure the benefit unless tracked separately",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "SMB churn will obscure the benefit unless tracked separately",
+                    "style": {
+                      "size_pt": 20.0,
+                      "font": "Aptos Display",
+                      "bold": "1",
+                      "italic": null,
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos Display"
+              ],
+              "colors": [
+                "#FFFFFF"
+              ],
+              "bold_values": [
+                "1"
+              ],
+              "italic_values": [],
+              "min_size_pt": 20.0,
+              "max_size_pt": 20.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "callout"
+        },
+        {
+          "shape_id": 12,
+          "shape_name": "Rounded Rectangle 11",
+          "description": "",
+          "shape_path": "12",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 12,
+          "geometry": {
+            "x": 7726679,
+            "y": 2084831,
+            "cx": 2907792,
+            "cy": 2971800,
+            "x_in": 8.45,
+            "y_in": 2.28,
+            "w_in": 3.18,
+            "h_in": 3.25,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#2A333E",
+            "line": {
+              "width": "12700"
+            }
+          },
+          "has_text": false,
+          "text": {
+            "full_text": "",
+            "paragraphs": [
+              {
+                "text": "",
+                "level": null,
+                "alignment": "ctr",
+                "run_count": 0,
+                "runs": []
+              }
+            ],
+            "font_profile": {
+              "fonts": [],
+              "colors": [],
+              "bold_values": [],
+              "italic_values": [],
+              "min_size_pt": null,
+              "max_size_pt": null,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "visual"
+        },
+        {
+          "shape_id": 13,
+          "shape_name": "Rectangle 12",
+          "description": "",
+          "shape_path": "13",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 13,
+          "geometry": {
+            "x": 7726679,
+            "y": 2084831,
+            "cx": 2907792,
+            "cy": 137160,
+            "x_in": 8.45,
+            "y_in": 2.28,
+            "w_in": 3.18,
+            "h_in": 0.15,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#119E92",
+            "line": {
+              "width": null
+            }
+          },
+          "has_text": false,
+          "text": {
+            "full_text": "",
+            "paragraphs": [
+              {
+                "text": "",
+                "level": null,
+                "alignment": "ctr",
+                "run_count": 0,
+                "runs": []
+              }
+            ],
+            "font_profile": {
+              "fonts": [],
+              "colors": [],
+              "bold_values": [],
+              "italic_values": [],
+              "min_size_pt": null,
+              "max_size_pt": null,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "visual"
+        },
+        {
+          "shape_id": 14,
+          "shape_name": "TextBox 13",
+          "description": "",
+          "shape_path": "14",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 14,
+          "geometry": {
+            "x": 7982711,
+            "y": 2487168,
+            "cx": 1371600,
+            "cy": 256032,
+            "x_in": 8.73,
+            "y_in": 2.72,
+            "w_in": 1.5,
+            "h_in": 0.28,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#119E92",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "Next action",
+            "paragraphs": [
+              {
+                "text": "Next action",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Next action",
+                    "style": {
+                      "size_pt": 12.0,
+                      "font": "Aptos",
+                      "bold": "1",
+                      "italic": null,
+                      "color": "#119E92"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#119E92"
+              ],
+              "bold_values": [
+                "1"
+              ],
+              "italic_values": [],
+              "min_size_pt": 12.0,
+              "max_size_pt": 12.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "label"
+        },
+        {
+          "shape_id": 15,
+          "shape_name": "TextBox 14",
+          "description": "",
+          "shape_path": "15",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 15,
+          "geometry": {
+            "x": 7982711,
+            "y": 3035808,
+            "cx": 2194560,
+            "cy": 1143000,
+            "x_in": 8.73,
+            "y_in": 3.32,
+            "w_in": 2.4,
+            "h_in": 1.25,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#FFFFFF",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "Install weekly pipeline QA with owner-level accountability",
+            "paragraphs": [
+              {
+                "text": "Install weekly pipeline QA with owner-level accountability",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Install weekly pipeline QA with owner-level accountability",
+                    "style": {
+                      "size_pt": 20.0,
+                      "font": "Aptos Display",
+                      "bold": "1",
+                      "italic": null,
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos Display"
+              ],
+              "colors": [
+                "#FFFFFF"
+              ],
+              "bold_values": [
+                "1"
+              ],
+              "italic_values": [],
+              "min_size_pt": 20.0,
+              "max_size_pt": 20.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "callout"
+        },
+        {
+          "shape_id": 16,
+          "shape_name": "TextBox 15",
+          "description": "",
+          "shape_path": "16",
+          "xml_kind": "sp",
+          "shape_kind": "text_or_shape",
+          "z_order": 16,
+          "geometry": {
+            "x": 713232,
+            "y": 6291072,
+            "cx": 5029200,
+            "cy": 219456,
+            "x_in": 0.78,
+            "y_in": 6.88,
+            "w_in": 5.5,
+            "h_in": 0.24,
+            "rot": null
+          },
+          "placeholder": null,
+          "style": {
+            "fill": "#8F9DAA",
+            "line": null
+          },
+          "has_text": true,
+          "text": {
+            "full_text": "Decision draft for leadership discussion",
+            "paragraphs": [
+              {
+                "text": "Decision draft for leadership discussion",
+                "level": null,
+                "alignment": null,
+                "run_count": 1,
+                "runs": [
+                  {
+                    "text": "Decision draft for leadership discussion",
+                    "style": {
+                      "size_pt": 8.0,
+                      "font": "Aptos",
+                      "bold": "0",
+                      "italic": null,
+                      "color": "#8F9DAA"
+                    }
+                  }
+                ]
+              }
+            ],
+            "font_profile": {
+              "fonts": [
+                "Aptos"
+              ],
+              "colors": [
+                "#8F9DAA"
+              ],
+              "bold_values": [
+                "0"
+              ],
+              "italic_values": [],
+              "min_size_pt": 8.0,
+              "max_size_pt": 8.0,
+              "paragraph_count": 1
+            }
+          },
+          "has_table": false,
+          "table": null,
+          "has_chart": false,
+          "role": "footer"
+        }
+      ]
+    }
+  ]
+}
